@@ -16,7 +16,7 @@ flag.txt
 uploads
 root@tryhackme-2204:/opt/Speed_Chat# [Kroot@tryhackme-2204:/opt/Speed_Chat# [K[?2004hroot@tryhackme-2204:/opt/Speed_Chat# cat fl     [Kag.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag.txt
 [Kcat flag.txt[Kcat flag.txt[Kcat flag.txt
-THM{R3v3rs3_Sh3ll_L0v3_C0nn3ct10ns}root@tryhackme-2204:/opt/Speed_Chat# [KTHM{R3v3rs3_Sh3ll_L0v3_C0nn3ct10ns}root@tryhackme-2204:/opt/Speed_Chat# [K[?2004hTHM{R3v3rs3_Sh3ll_L0v3_C0nn3ct10ns}root@tryhackme-2204:/opt/Speed_Chat# su[Kyste,[Kmctl status ssh[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsystemctl status ssh
+THM{REDACTED}root@tryhackme-2204:/opt/Speed_Chat# [KTHM{REDACTED}root@tryhackme-2204:/opt/Speed_Chat# [K[?2004hTHM{R3v3rs3_Sh3ll_L0v3_C0nn3ct10ns}root@tryhackme-2204:/opt/Speed_Chat# su[Kyste,[Kmctl status ssh[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsystemctl status ssh
 [Ksystemctl status ssh[Ksystemctl status ssh[Ksystemctl status ssh
 ● ssh.service - OpenBSD Secure Shell server
      Loaded: loaded (/lib/systemd/system/ssh.service; enabled; vendor preset: enabled)
