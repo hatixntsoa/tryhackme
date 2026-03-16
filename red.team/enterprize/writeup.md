@@ -382,7 +382,7 @@ Wait ~2 minutes. You get a shell as **john**.
 
 ```bash
 cat /home/john/user.txt
-# THM{a99acf52687be464db48eca3b3359572}
+# THM{REDACTED}
 ```
 
 ---
