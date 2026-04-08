@@ -85,7 +85,7 @@ cat /home/dylan/user.txt
 
 ```
 user.txt
-Answer format: THM{********************************}
+Answer format: THM{REDACTED}
 Check
 ```
 
@@ -134,7 +134,7 @@ cat /root/root.txt
 
 ```
 root.txt
-Answer format: THM{********************************}
+Answer format: THM{REDACTED}
 Check
 ```
 
