@@ -29,7 +29,7 @@ Welcome to Ubuntu 18.04.3 LTS (GNU/Linux 4.15.0-62-generic x86_64)
 ]0;peppermint-butler@at: ~[01;32mpeppermint-butler@at[00m:[01;34m~[00m$ ls
 [0m[01;35mbutler-1.jpg[0m  flag3
 ]0;peppermint-butler@at: ~[01;32mpeppermint-butler@at[00m:[01;34m~[00m$ cat flgar[K[K[Kag3
-tryhackme{N0Bl4ckM4g1cH3r3}
+tryhackme{REDACTED}
 ]0;peppermint-butler@at: ~[01;32mpeppermint-butler@at[00m:[01;34m~[00m$ ping 10.9.3.166
 PING 10.9.3.166 (10.9.3.166) 56(84) bytes of data.
 ^C

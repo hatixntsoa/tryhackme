@@ -30,7 +30,7 @@ Last login: Fri Sep 20 20:09:31 2019 from 192.168.245.129
 ]0;marceline@at: ~[01;32mmarceline@at[00m:[01;34m~[00m$ ls
 flag2  I-got-a-secret.txt
 ]0;marceline@at: ~[01;32mmarceline@at[00m:[01;34m~[00m$ cat flag2
-tryhackme{N1c30n3Sp0rt}
+tryhackme{REDACTED}
 ]0;marceline@at: ~[01;32mmarceline@at[00m:[01;34m~[00m$ cat I-got-a-secret.txt 
 Hello Finn,
 

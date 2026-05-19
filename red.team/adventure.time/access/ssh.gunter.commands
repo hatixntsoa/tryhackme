@@ -30,7 +30,7 @@ Last login: Fri Sep 20 20:41:57 2019 from 192.168.245.129
 ]0;gunter@at: ~[01;32mgunter@at[00m:[01;34m~[00m$ ls
 flag4
 ]0;gunter@at: ~[01;32mgunter@at[00m:[01;34m~[00m$ cat flga[K[Kag4
-tryhackme{P1ngu1nsRul3!}
+tryhackme{REDACTED}
 ]0;gunter@at: ~[01;32mgunter@at[00m:[01;34m~[00m$ find / -perm -u=s -type f 2W/dev/null[1P/dev/null>/dev/null
 /usr/sbin/pppd
 /usr/sbin/exim4
@@ -236,7 +236,7 @@ Secret project number: 211243A
 Name opbject: BMO
 Rol object: Spy
 
-In case of emergency use resetcode: tryhackme{Th1s1s4c0d3F0rBM0}
+In case of emergency use resetcode: tryhackme{REDACTED}
 
 
 -------
