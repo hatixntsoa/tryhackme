@@ -60,7 +60,7 @@ Last login: Sat Jan 11 16:50:18 2025 from 10.9.3.166
 [?2004htim@silver-platter:~$ ls
 [?2004luser.txt
 [?2004htim@silver-platter:~$ cat user.txt 
-[?2004lTHM{c4ca4238a0b923820dcc509a6f75849b}
+[?2004lTHM{REDACTED}
 [?2004htim@silver-platter:~$ find / -na[K[K[K[K[K[K[K[K[K[Kuname -r
 [?2004l5.15.0-91-generic
 [?2004htim@silver-platter:~$ uname -a
@@ -207298,7 +207298,7 @@ password.txt      [01;34mtmux-1001[0m
 [?2004l[?2004h]0;root@silver-platter: ~root@silver-platter:~# ls
 [?2004lroot.txt  [0m[01;34msnap[0m  [01;32mstart_docker_containers.sh[0m
 [?2004h]0;root@silver-platter: ~root@silver-platter:~# cat root.txt
-[?2004lTHM{098f6bcd4621d373cade4e832627b4f6}
+[?2004lTHM{REDACTED}
 [?2004h]0;root@silver-platter: ~root@silver-platter:~# exit
 [?2004lexit
 [?2004h]0;tyler@silver-platter: /tmp[01;32mtyler@silver-platter[00m:[01;34m/tmp[00m$ exit
