@@ -207,7 +207,7 @@ ls
 note.txt  root.txt  snap
 root@mountaineer:~# cat t root.txt
 cat root.txt
-a41824310a621855d9ed507f29eed757
+REDACTED
 root@mountaineer:~# cat note.txt
 cat note.txt
 Dear Adventurers,
