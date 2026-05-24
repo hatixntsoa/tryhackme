@@ -36,7 +36,7 @@ See "man sudo_root" for details.
 [?2004h]0;admin@ubuntu-jammy: ~[01;32madmin@ubuntu-jammy[00m:[01;34m~[00m$ ls
 [?2004lflag.txt
 [?2004h]0;admin@ubuntu-jammy: ~[01;32madmin@ubuntu-jammy[00m:[01;34m~[00m$ cat flag.txt
-[?2004lTHM{this_is_the_way_step_inside_jNu8uJ9tvKfH1n48}
+[?2004lTHM{REDACTED}
 [?2004h]0;admin@ubuntu-jammy: ~[01;32madmin@ubuntu-jammy[00m:[01;34m~[00m$ sudo su
 [?2004l[sudo] password for admin: 
 Sorry, try again.
