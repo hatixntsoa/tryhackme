@@ -13,7 +13,7 @@ ls
 internal  user1.txt
 john@Breakme:~$ cat user1.txt
 cat user1.txt
-5c3ea0d312568c7ac68d213785b26677
+REDACTED
 john@Breakme:~$ id
 id
 uid=1002(john) gid=1002(john) groups=1002(john)

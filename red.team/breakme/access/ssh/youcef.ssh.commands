@@ -92,7 +92,7 @@ drwxr-xr-x  3 root root 4096 Aug 17  2021 .local
 -rw-r--r--  1 root root  161 Jul  9  2019 .profile
 -rw-------  1 root root   33 Aug  3  2023 .root.txt
 > system, "ls -al /root"^[[D                 cat /root/.root.txt"
-e257d58481412f8772e9fb9fd47d8ca4
+REDACTED
 > system, "cat /root/.root.txt"^[[D              jail.py"
 import os
 
@@ -195,7 +195,7 @@ drwx------ 2 youcef youcef  4096 Aug  5  2023 [01;34m.ssh[0m
 [?2004l[?2004h]0;youcef@Breakme: ~/.ssh[01;32myoucef@Breakme[00m:[01;34m~/.ssh[00m$ ls
 [?2004lauthorized_keys  id_rsa  user2.txt
 [?2004h]0;youcef@Breakme: ~/.ssh[01;32myoucef@Breakme[00m:[01;34m~/.ssh[00m$ cat user2.txt
-[?2004ldf5b1b7f4f74a416ae27673b22633c1b
+[?2004lREDACTED
 [?2004h]0;youcef@Breakme: ~/.ssh[01;32myoucef@Breakme[00m:[01;34m~/.ssh[00m$ exit
 [?2004llogout
 Connection to breakme.thm closed.
