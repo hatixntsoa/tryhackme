@@ -20,7 +20,7 @@ CONTRIBUTING.md  README.md	bin	     lib	webapps
 LICENSE		 RELEASE-NOTES	conf	     logs	work
 tomcat@Backtrack:~$ cat flag1.txt
 cat flag1.txt
-THM{823e4e40ead9683b06a8194eab01cee8}
+THM{REDACTED}
 tomcat@Backtrack:~$ ls
 ls
 BUILDING.txt	 NOTICE		RUNNING.txt  flag1.txt	temp
@@ -28,7 +28,7 @@ CONTRIBUTING.md  README.md	bin	     lib	webapps
 LICENSE		 RELEASE-NOTES	conf	     logs	work
 tomcat@Backtrack:~$ cat flag1.txt
 cat flag1.txt
-THM{823e4e40ead9683b06a8194eab01cee8}
+THM{REDACTED}
 tomcat@Backtrack:~$ sudo -l
 sudo -l
 Matching Defaults entries for tomcat on Backtrack:

