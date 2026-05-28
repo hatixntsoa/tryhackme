@@ -12,7 +12,7 @@ Last login: Sat Jan 18 23:00:41 2025 from 10.9.3.166
 [?2004h]0;user@debian: ~[01;32muser@debian[00m:[01;34m~[00m$ ls
 [?2004l[0m[01;34mDesktop[0m  [01;34mDocuments[0m  [01;34mDownloads[0m  [01;34mMusic[0m  [01;34mPictures[0m  [01;34mPublic[0m  [01;34mTemplates[0m  user.txt  [01;34mVideos[0m
 [?2004h]0;user@debian: ~[01;32muser@debian[00m:[01;34m~[00m$ cat user.txt
-[?2004lTHM{f03b9c698c76d1058dd93807aa42b2de}
+[?2004lTHM{REDACTED}
 [?2004h]0;user@debian: ~[01;32muser@debian[00m:[01;34m~[00m$ whoami
 [?2004luser
 [?2004h]0;user@debian: ~[01;32muser@debian[00m:[01;34m~[00m$ id

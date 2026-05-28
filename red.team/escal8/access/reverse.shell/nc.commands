@@ -7173,7 +7173,7 @@ ls
 dizquetv  root.txt
 root@debian:/mnt/host/root# cat root.txt
 cat root.txt
-THM{80689b9354418ba2ff0ffa503572f7ac}
+THM{REDACTED}
 root@debian:/mnt/host/root# exit
 exit
 exit
