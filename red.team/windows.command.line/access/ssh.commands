@@ -286,7 +286,7 @@ user@WINSRV2022-CORE C:\Treasure\Hunt>dir
 ]0;Administrator: C:\Windows\system32\conhost.exe
 user@WINSRV2022-CORE C:\Treasure\Hunt>type flag.txt
 ]0;Administrator: C:\Windows\system32\conhost.exe - type  flag.txt
-THM{CLI_POWER}
+THM{REDACTED}
 ]0;Administrator: C:\Windows\system32\conhost.exe
 user@WINSRV2022-CORE C:\Treasure\Hunt>exit
 ]0;C:\Windows\system32\conhost.exeConnection to win.cmd.thm closed.
