@@ -65,7 +65,7 @@ Last login: Thu Apr  4 17:26:03 2024 from 192.168.0.112
 ⠀⠘⠋⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
 
-THM{9f2ce3df1beeecaf695b3a8560c682704c31b17a}
+THM{REDACTED}
 ]0;comte@cheesectf: ~[01;32mcomte@cheesectf[00m:[01;34m~[00m$ sudo -l
 User comte may run the following commands on cheesectf:
     (ALL) NOPASSWD: /bin/systemctl daemon-reload
@@ -147,7 +147,7 @@ User comte may run the following commands on cheesectf:
  \___|_| |_|\___|\___||___/\___| |_|___/ |_|_|_|  \___|
 
 
-THM{dca75486094810807faf4b7b0a929b11e5e0167c}
+THM{REDACTED}
 ]0;comte@cheesectf: /opt[01;32mcomte@cheesectf[00m:[01;34m/opt[00m$ exit
 logout
 Connection to cheese.ctf.thm closed.
