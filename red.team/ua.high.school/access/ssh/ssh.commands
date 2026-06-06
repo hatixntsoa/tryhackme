@@ -38,7 +38,7 @@ Last login: Tue Jan 21 20:41:40 2025 from 10.9.3.166
 ]0;deku@myheroacademia: ~[01;32mdeku@myheroacademia[00m:[01;34m~[00m$ ls
 user.txt
 ]0;deku@myheroacademia: ~[01;32mdeku@myheroacademia[00m:[01;34m~[00m$ cat user.txt
-THM{W3lC0m3_D3kU_1A_0n3f0rAll??}
+THM{REDACTED}
 ]0;deku@myheroacademia: ~[01;32mdeku@myheroacademia[00m:[01;34m~[00m$ sudo -l
 [sudo] password for deku: 
 Matching Defaults entries for deku on myheroacademia:
