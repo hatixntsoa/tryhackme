@@ -18,7 +18,7 @@ ls
 user.txt
 www-data@ubuntu:/home/ryan$ cat user.txt
 cat user.txt
-THM{Sh3llSh0ck_r0ckz}
+THM{REDACTED}
 www-data@ubuntu:/home/ryan$ cat /etc/*-release
 cat /etc/*-release
 DISTRIB_ID=Ubuntu
@@ -99,7 +99,7 @@ sh: 5: cd: can't cd to .root
 # ls
 root.txt
 # cat root.txt
-THM{g00d_j0b_0day_is_Pleased}
+THM{REDACTED}
 # cd /home
 # ls
 ryan
