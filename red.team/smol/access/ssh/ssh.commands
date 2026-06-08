@@ -165,7 +165,7 @@ drwx------  3 root root 4.0K Jun 21  2023 [01;34msnap[0m
 drwx------  2 root root 4.0K Jun  2  2023 [01;34m.ssh[0m
 -rw-rw-rw-  1 root root  14K May  2  2024 .viminfo
 [31mroot@smol[0m:[34m~[0m$ cat root.txt
-bf89ea3ea01992353aef1f576214d4e4
+REDACTED
 [31mroot@smol[0m:[34m~[0m$ ls[K[Kcd .ssh
 [31mroot@smol[0m:[34m~/.ssh[0m$ ls
 total 20K

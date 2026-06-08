@@ -218,7 +218,7 @@ ls
 user.txt
 diego@smol:~$ xa  cat user.txt
 cat user.txt
-45edaec653ff9ee06236b7ce72b86963
+REDACTED
 diego@smol:~$ ^X  cd ..
 cd ..
 diego@smol:/home$ ;s -l     ls -l
