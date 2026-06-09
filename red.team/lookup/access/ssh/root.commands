@@ -48,7 +48,7 @@ lrwxrwxrwx  1 root root    9 Jul 31  2023 [01;36m.selected_editor[0m -> [40;3
 drwx------  2 root root 4.0K Jan 11  2024 [01;34m.ssh[0m
 -rw-rw-rw-  1 root root  17K May 13  2024 .viminfo
 [31mroot@lookup[0m:[34m~[0m# cat root.txt
-5a285a9f257e45c68bb6c9f9f57d18e8
+REDACTED
 [31mroot@lookup[0m:[34m~[0m# exit
 logout
 Connection to lookup.thm closed.

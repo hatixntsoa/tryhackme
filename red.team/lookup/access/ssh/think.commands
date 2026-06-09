@@ -38,7 +38,7 @@ Last login: Sun May 12 12:07:25 2024 from 192.168.14.1
 ]0;think@lookup: ~[01;32mthink@lookup[00m:[01;34m~[00m$ ls
 user.txt
 ]0;think@lookup: ~[01;32mthink@lookup[00m:[01;34m~[00m$ cat user.txt
-38375fb4dd8baa2b2039ac03d92b820e
+REDACTED
 ]0;think@lookup: ~[01;32mthink@lookup[00m:[01;34m~[00m$ sudo -l
 [sudo] password for think: 
 Matching Defaults entries for think on lookup:
