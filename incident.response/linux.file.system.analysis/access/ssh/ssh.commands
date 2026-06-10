@@ -32,7 +32,7 @@ Last login: Fri Feb 14 08:33:24 2025 from 10.8.61.245
 ]0;investigator@ip-10-10-81-153: ~[01;32minvestigator@ip-10-10-81-153[00m:[01;34m~[00m$ export PATH=/mnt/usb/bin:/mnt/usb/sbin
 ]0;investigator@ip-10-10-81-153: ~[01;32minvestigator@ip-10-10-81-153[00m:[01;34m~[00m$ export LD_LIBRARY_PATH=/mnt/usb/lib:/mnt/usb/lib64
 ]0;investigator@ip-10-10-81-153: ~[01;32minvestigator@ip-10-10-81-153[00m:[01;34m~[00m$ check-env
-THM{5514ec4f1ce82f63867806d3cd95dbd8}
+THM{REDACTED}
 ]0;investigator@ip-10-10-81-153: ~[01;32minvestigator@ip-10-10-81-153[00m:[01;34m~[00m$ ls -al /var/www/html/
 total 32
 drwxr-xr-x 4 root     root      4096 Feb 12  2024 [0m[01;34m.[0m
@@ -203,7 +203,7 @@ Change: 2024-02-13 00:34:50.679215113 +0000
 ]0;investigator@ip-10-10-81-153: ~[01;32minvestigator@ip-10-10-81-153[00m:[01;34m~[00m$ find / [K[K[K[K[K[K[Kfind / -user bob -cmin -1 2>/dev/null
 /var/tmp/findme.txt
 ]0;investigator@ip-10-10-81-153: ~[01;32minvestigator@ip-10-10-81-153[00m:[01;34m~[00m$ cat /var/tmp/findme.txt
-THM{0b1313afd2136ca0faafb2daa2b430f3}
+THM{REDACTED}
 ]0;investigator@ip-10-10-81-153: ~[01;32minvestigator@ip-10-10-81-153[00m:[01;34m~[00m$ file --mime-type /var/www/html/assets/reverse.elf
 /var/www/html/assets/reverse.elf: application/x-executable
 ]0;investigator@ip-10-10-81-153: ~[01;32minvestigator@ip-10-10-81-153[00m:[01;34m~[00m$ stqt[K[Kat /etc/o[Khosts
@@ -524,7 +524,7 @@ ls -al /var/tmp
 exit
 useradd -o -u 0 b4ckd00r3d
 exit
-THM{f38279ab9c6af1215815e5f7bbad891b}
+THM{REDACTED}
 ]0;investigator@ip-10-10-81-153: ~[01;32minvestigator@ip-10-10-81-153[00m:[01;34m~[00m$ ls =al[K[K-[K[K-al /home/bobo[K
 total 36
 drwxr-xr-x 4 bob  bob  4096 Feb 12  2024 [0m[01;34m.[0m
