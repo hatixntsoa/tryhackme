@@ -210,7 +210,7 @@ drwxr-xr-x  2 root root 4096 Mar 16  2024 __pycache__
 -rw-r--r--  1 root root   66 Mar 10  2024 .selected_editor
 -rw-r--r--  1 beth beth  175 Mar 16  2024 test.py
 bash-4.4# cat .root.txt
-THM{l0nd0n_br1d63_p47ch3d}
+THM{REDACTED}
 bash-4.4# cd /home
 bash-4.4# ls
 beth  charles

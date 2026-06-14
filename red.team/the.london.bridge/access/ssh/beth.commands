@@ -44,7 +44,7 @@ drwxrwxr-x  2 beth beth 4096 Feb 17 07:21 [01;34muploads[0m
 ]0;beth@london: ~[01;32mbeth@london[00m:[01;34m~[00m$ find / -type f -name 'user.txt' 2>/dev/null
 /home/beth/__pycache__/user.txt
 ]0;beth@london: ~[01;32mbeth@london[00m:[01;34m~[00m$ cat /home/beth/__pycache__/user.txt
-THM{l0n6_l1v3_7h3_qu33n}
+THM{REDACTED}
 ]0;beth@london: ~[01;32mbeth@london[00m:[01;34m~[00m$ cat /etc/passwd
 root:x:0:0:root:/root:/bin/bash
 daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
