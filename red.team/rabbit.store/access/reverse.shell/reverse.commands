@@ -13,7 +13,7 @@ templates
 snap
 user.txt
 [K[K[?2004hcat user.txt[?2004l[K[?2004hcat user.txt
-[K98d3a30fa86523c580144d317be0c47e
+[KREDACTED
 [K[K[?2004hpython3 -c 'import pty;pty.spawn("/bin/bash")[C[C[C[C[C[C[C[C[C[C[C[C[C'[?2004l[K[?2004hpython3 -c 'import pty;pty.spawn("/bin/bash")'
 [Kazrael@forge:~$ [Kazrael@forge:~$ [K[?2004hazrael@forge:~$ ls[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls
 [Kls
