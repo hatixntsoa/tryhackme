@@ -1034,12 +1034,12 @@ bzgwDOzGcvn2cAAAAOcm9vdEBwdWJsaXNoZXIBAgMEBQ==
 -----END OPENSSH PRIVATE KEY-----
 bash-5.0# cd /root
 bash-5.0# cat root.txt
-3a4225cc9e85709adda6ef55d6a4f2ca  
+REDACTED  
 bash-5.0# cd /home/thion  nk
 bash-5.0# ls
 spip  user.txt
 bash-5.0# cat user.txt
-fa229046d44eda6a3598c73ad96f4ca5  
+REDACTED  
 bash-5.0# exit
 exit
 ]0;think@publisher: /opt[01;32mthink@publisher[00m:[01;34m/opt[00m$ exit
