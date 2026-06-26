@@ -34,7 +34,7 @@ Last login: Mon Jan 29 13:44:19 2024
 ]0;jack@ubuntu: ~[01;32mjack@ubuntu[00m:[01;34m~[00m$ ls
 user.txt
 ]0;jack@ubuntu: ~[01;32mjack@ubuntu[00m:[01;34m~[00m$ cat user.txt
-1ca4eb201787acbfcf9e70fca87b866a
+REDACTED
 ]0;jack@ubuntu: ~[01;32mjack@ubuntu[00m:[01;34m~[00m$ find [K[K[K[K[Kfind / -name *.txt -type f 2>/dev/null
 /home/jack/user.txt
 ]0;jack@ubuntu: ~[01;32mjack@ubuntu[00m:[01;34m~[00m$ cd /opt
