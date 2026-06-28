@@ -163,7 +163,7 @@ uid=0(root) gid=0(root) groups=0(root)
 ]0;root@dirty-pipe: ~root@dirty-pipe:~# ls
 flag.txt
 ]0;root@dirty-pipe: ~root@dirty-pipe:~# cat flag.txt
-THM{MmU4Zjg0NDdjNjFiZWM5ZjUyZGEyMzlm}
+THM{REDACTED}
 ]0;root@dirty-pipe: ~root@dirty-pipe:~# [K]0;root@dirty-pipe: ~root@dirty-pipe:~# [K]0;root@dirty-pipe: ~root@dirty-pipe:~# [K]0;root@dirty-pipe: ~root@dirty-pipe:~# [K]0;root@dirty-pipe: ~root@dirty-pipe:~# [K]0;root@dirty-pipe: ~root@dirty-pipe:~# [K]0;root@dirty-pipe: ~root@dirty-pipe:~# [K]0;root@dirty-pipe: ~root@dirty-pipe:~# [K]0;root@dirty-pipe: ~root@dirty-pipe:~# [K]0;root@dirty-pipe: ~root@dirty-pipe:~# ls -a
 [0m[01;34m.[0m   [01;36m.bash_history[0m  [01;34m.cache[0m    .profile
 [01;34m..[0m  .bashrc        flag.txt  [01;34m.ssh[0m
