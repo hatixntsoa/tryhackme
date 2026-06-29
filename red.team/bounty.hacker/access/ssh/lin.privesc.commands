@@ -26,7 +26,7 @@ uid=0(root) gid=0(root) groups=0(root)
 # ls
 root.txt
 # cat root.txt
-THM{80UN7Y_h4cK3r}
+THM{REDACTED}
 # ls -al
 total 40
 drwx------  5 root root 4096 Jun  7  2020 .
