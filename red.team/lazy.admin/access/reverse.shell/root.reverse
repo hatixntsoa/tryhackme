@@ -11,7 +11,7 @@ root@THM-Chal:~# [Kroot@THM-Chal:~# [K[?2004hroot@THM-Chal:~# ls[?20
 [Kroot.txt
 root@THM-Chal:~# [Kroot@THM-Chal:~# [K[?2004hroot@THM-Chal:~# cat root.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat root.txt
 [Kcat root.txt
-[KTHM{6637f41d0177b6f37cb20d775124699f}
+[KTHM{REDACTED}
 root@THM-Chal:~# [Kroot@THM-Chal:~# [K[?2004hroot@THM-Chal:~# ls -al[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls -al
 [Kls -al
 [Ktotal 28

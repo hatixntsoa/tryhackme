@@ -19,7 +19,7 @@ Desktop    Downloads  Pictures	Templates  backup.pl	     mysql_login.txt
 Documents  Music      Public	Videos	   examples.desktop  user.txt
 www-data@THM-Chal:/home/itguy$ [Kwww-data@THM-Chal:/home/itguy$ [K[?2004hwww-data@THM-Chal:/home/itguy$ cat user.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat user.txt
 [Kcat user.txt
-THM{63e5bce9271952aad1113b6f1ac28a07}
+THM{REDACTED}
 www-data@THM-Chal:/home/itguy$ [Kwww-data@THM-Chal:/home/itguy$ [K[?2004hwww-data@THM-Chal:/home/itguy$ cat backup.pl[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat backup.pl
 [Kcat backup.pl
 #!/usr/bin/perl

