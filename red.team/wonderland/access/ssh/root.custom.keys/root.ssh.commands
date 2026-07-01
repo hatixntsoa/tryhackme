@@ -30,7 +30,7 @@ applicable law.
 ]0;root@wonderland: ~root@wonderland:~# ls
 user.txt
 ]0;root@wonderland: ~root@wonderland:~# cat user.txt
-thm{"Curiouser and curiouser!"}
+thm{REDACTED}
 ]0;root@wonderland: ~root@wonderland:~# cd /home
 ]0;root@wonderland: /homeroot@wonderland:/home# ls
 [0m[01;34malice[0m  [01;34mhatter[0m  [01;34mrabbit[0m  [01;34mtryhackme[0m
@@ -38,7 +38,7 @@ thm{"Curiouser and curiouser!"}
 ]0;root@wonderland: /home/aliceroot@wonderland:/home/alice# ls
 random.py  root.txt  walrus_and_the_carpenter.py
 ]0;root@wonderland: /home/aliceroot@wonderland:/home/alice# cat root.txt
-thm{Twinkle, twinkle, little bat! How I wonder what you’re at!}
+thm{REDACTED}
 ]0;root@wonderland: /home/aliceroot@wonderland:/home/alice# exit
 logout
 Connection to wonderland.thm closed.

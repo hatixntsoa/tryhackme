@@ -56,7 +56,7 @@ hatter is not in the sudoers file.  This incident will be reported.
 # ls
 user.txt
 # cat user.txt
-thm{"Curiouser and curiouser!"}
+thm{REDACTED}
 # ls -al
 total 28
 drwx--x--x  4 root root 4096 May 25  2020 .
