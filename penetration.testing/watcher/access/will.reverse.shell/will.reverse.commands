@@ -88,7 +88,7 @@ scripts
 [K$ [K$ [K[?2004h$ ls[?2004l[C[C[K[?2004hls
 [Kflag_6.txt
 [K$ [K$ [K[?2004h$ cat flag_6.txt[C[C[?2004l[C[C[K[?2004hcat flag_6.txt
-[KFLAG{but_i_thought_my_script_was_secure}
+[KFLAG{REDACTED}
 [K$ [K$ [K[?2004h$ exit[C[C[?2004l[C[C[K[?2004hexit
 [KTraceback (most recent call last):
   File "/home/mat/scripts/will_script.py", line 3, in <module>

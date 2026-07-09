@@ -34,7 +34,7 @@ www-data@watcher:/var/www/html/more_secrets_a9f10a$ [Kwww-data@watcher:/var/
 [Kflag_3.txt
 www-data@watcher:/var/www/html/more_secrets_a9f10a$ [Kwww-data@watcher:/var/www/html/more_secrets_a9f10a$ [K[?2004hwww-data@watcher:/var/www/html/more_secrets_a9f10a$ cat flag3[K_3.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag_3.txt
 [Kcat flag_3.txt
-[KFLAG{lfi_what_a_guy}
+[KFLAG{REDACTED}
 www-data@watcher:/var/www/html/more_secrets_a9f10a$ [Kwww-data@watcher:/var/www/html/more_secrets_a9f10a$ [K[?2004hwww-data@watcher:/var/www/html/more_secrets_a9f10a$ exit[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hexit
 [Kexit
 exit

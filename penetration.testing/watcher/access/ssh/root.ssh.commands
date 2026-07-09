@@ -26,7 +26,7 @@ Last login: Thu Dec  3 03:25:38 2020
 ]0;root@watcher: ~root@watcher:~# ls
 flag_7.txt
 ]0;root@watcher: ~root@watcher:~# cat flag_7.txt
-FLAG{who_watches_the_watchers}
+FLAG{REDACTED}
 ]0;root@watcher: ~root@watcher:~# cd /go[K[Khome
 ]0;root@watcher: /homeroot@watcher:/home# ls
 [0m[01;34mftpuser[0m  [01;34mmat[0m  [01;34mtoby[0m  [01;34mwill[0m
@@ -36,7 +36,7 @@ FLAG{who_watches_the_watchers}
 ./will/flag_6.txt
 ./toby/flag_4.txt
 ]0;root@watcher: /homeroot@watcher:/home# cat ./will/flag_6.txt
-FLAG{but_i_thought_my_script_was_secure}
+FLAG{REDACTED}
 ]0;root@watcher: /homeroot@watcher:/home# exit
 logout
 Connection to watcher.thm closed.

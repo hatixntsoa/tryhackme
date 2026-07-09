@@ -138,7 +138,7 @@ www-data@watcher:/var/www/html$ [Kwww-data@watcher:/var/www/html$ [K[?2
 [Kflag_4.txt  jobs  note.txt
 www-data@watcher:/var/www/html$ [Kwww-data@watcher:/var/www/html$ [K[?2004hwww-data@watcher:/var/www/html$ sudo -u toby ls /home/toby[C[C[1P /home/toby[1P /home/tobyc /home/tobya /home/tobyt /home/toby[C[C[C[C[C[C[C[C[C[C[C/flag4[K_4.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsudo -u toby cat /home/toby/flag_4.txt
 [Ksudo -u toby cat /home/toby/flag_4.txt
-[KFLAG{chad_lifestyle}
+[KFLAG{REDACTED}
 www-data@watcher:/var/www/html$ [Kwww-data@watcher:/var/www/html$ [K[?2004hwww-data@watcher:/var/www/html$ sudo -u toby cat /home/toby/flag_4.txt[C[C[1P /home/toby/flag_4.txt[1P /home/toby/flag_4.txt[1P /home/toby/flag_4.txtl /home/toby/flag_4.txts /home/toby/flag_4.txt[C /home/toby/flag_4.txt- /home/toby/flag_4.txta /home/toby/flag_4.txtl /home/toby/flag_4.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsudo -u toby ls -al /home/toby
 [Ksudo -u toby ls -al /home/toby
 [Ktotal 44

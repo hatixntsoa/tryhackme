@@ -6,7 +6,7 @@ Script started on 2025-04-09 12:40:10+03:00 [COMMAND="rlwrap nc -lnvp 4444" TERM
 [Kcow.jpg  flag_5.txt  note.txt  scripts
 mat@watcher:~$ [Kmat@watcher:~$ [K[?2004hmat@watcher:~$ cat flag_5.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag_5.txt
 [Kcat flag_5.txt
-[KFLAG{live_by_the_cow_die_by_the_cow}
+[KFLAG{REDACTED}
 mat@watcher:~$ [Kmat@watcher:~$ [K[?2004hmat@watcher:~$ sudo -l[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsudo -l
 [Ksudo -l
 [KMatching Defaults entries for mat on watcher:
