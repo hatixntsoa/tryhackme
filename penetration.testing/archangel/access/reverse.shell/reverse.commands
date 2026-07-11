@@ -26,7 +26,7 @@ www-data@ubuntu:/home/archangel$ [Kwww-data@ubuntu:/home/archangel$ [K[
 [Kcat: user.txr: No such file or directory
 www-data@ubuntu:/home/archangel$ [Kwww-data@ubuntu:/home/archangel$ [K[?2004hwww-data@ubuntu:/home/archangel$ cat user.txr[Kt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat user.txt
 [Kcat user.txt
-[Kthm{lf1_t0_rc3_1s_tr1cky}
+[Kthm{REDACTED}
 www-data@ubuntu:/home/archangel$ [Kwww-data@ubuntu:/home/archangel$ [K[?2004hwww-data@ubuntu:/home/archangel$ [7mfind / -user archangel -type f 2>/dev/null | grep -v /proc[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hfind / -user archangel -type f 2>/dev/null | grep -v /proc
 [K<-user archangel -type f 2>/dev/null | grep -v /proc
 [K/opt/helloworld.sh

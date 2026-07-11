@@ -22,7 +22,7 @@ secret
 user.txt
 archangel@ubuntu:~$ [Karchangel@ubuntu:~$ [K[?2004harchangel@ubuntu:~$ cat user.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat user.txt
 [Kcat user.txt[Kcat user.txt[Kcat user.txt
-thm{lf1_t0_rc3_1s_tr1cky}
+thm{REDACTED}
 archangel@ubuntu:~$ [Karchangel@ubuntu:~$ [K[?2004harchangel@ubuntu:~$ cd secret[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd secret
 [Kcd secret[Kcd secret[Kcd secret
 archangel@ubuntu:~/secret$ [Karchangel@ubuntu:~/secret$ [K[?2004harchangel@ubuntu:~/secret$ ls[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls
@@ -31,7 +31,7 @@ backup
 user2.txt
 archangel@ubuntu:~/secret$ [Karchangel@ubuntu:~/secret$ [K[?2004harchangel@ubuntu:~/secret$ cat user2.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat user2.txt
 [Kcat user2.txt[Kcat user2.txt[Kcat user2.txt
-thm{h0r1zont4l_pr1v1l3g3_2sc4ll4t10n_us1ng_cr0n}
+thm{REDACTED}
 archangel@ubuntu:~/secret$ [Karchangel@ubuntu:~/secret$ [K[?2004harchangel@ubuntu:~/secret$ ls -l[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls -l
 [Kls -l[Kls -l[Kls -l
 total 24
@@ -92,7 +92,7 @@ drwxr-xr-x  3 root root 4096 Nov 16  2020 .local
 -rw-r--r--  1 root root   68 Nov 19  2020 root.txt
 root@ubuntu:/root# [Kroot@ubuntu:/root# [K[?2004hroot@ubuntu:/root# cat root.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat root.txt
 [Kcat root.txt[Kcat root.txt[Kcat root.txt
-thm{p4th_v4r1abl3_expl01tat1ion_f0r_v3rt1c4l_pr1v1l3g3_3sc4ll4t10n}
+thm{REDACTED}
 root@ubuntu:/root# [Kroot@ubuntu:/root# [K[?2004hroot@ubuntu:/root# exit[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hexit
 [Kexit
 exit
