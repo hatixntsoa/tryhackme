@@ -46,7 +46,7 @@ drwx------ 2 root root 4096 Sep 15  2021 [0m[01;34m.[0m
 drwx------ 6 root root 4096 Apr 12 21:13 [01;34m..[0m
 -rw------- 1 root root   93 Apr 12 21:12 authorized_keys
 ]0;root@hamlet: ~root@hamlet:~# cat flag
-THM{6_though_this_be_madness_yet_there_is_method_in_t}
+THM{REDACTED}
 ]0;root@hamlet: ~root@hamlet:~# whci[Kich mc[K[K[K[K[K[K[K[Kich nc
 
 Command 'wich' not found, did you mean:
