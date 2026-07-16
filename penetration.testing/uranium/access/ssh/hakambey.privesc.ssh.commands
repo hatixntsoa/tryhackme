@@ -52,11 +52,11 @@ drwx------ 2 root root 4096 Apr  9  2021 [0m[01;34m.[0m
 drwx------ 4 root root 4096 May  6  2021 [01;34m..[0m
 -rw------- 1 root root    0 Apr  9  2021 authorized_keys
 ]0;root@uranium: ~root@uranium:~# cat root.txt
-thm{81498047439cc0426bafa1db5da699cd}
+thm{REDACTED}
 ]0;root@uranium: ~root@uranium:~# cat /var/www/html/
 assets/       images/       index.html    LICENSE.txt   README.txt    web_flag.txt  
 ]0;root@uranium: ~root@uranium:~# cat /var/www/html/web_flag.txt 
-thm{019d332a6a223a98b955c160b3e6750a}
+thm{REDACTED}
 ]0;root@uranium: ~root@uranium:~# exit
 exit
 You have mail in /var/mail/hakanbey

