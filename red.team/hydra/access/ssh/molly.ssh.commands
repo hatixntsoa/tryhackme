@@ -19,7 +19,7 @@ Last login: Tue Dec 17 14:37:49 2019 from 10.8.11.98
 ]0;molly@ip-10-10-50-139: ~[01;32mmolly@ip-10-10-50-139[00m:[01;34m~[00m$ ls
 flag2.txt
 ]0;molly@ip-10-10-50-139: ~[01;32mmolly@ip-10-10-50-139[00m:[01;34m~[00m$ cat flag2.txt
-THM{c8eeb0468febbadea859baeb33b2541b}
+THM{REDACTED}
 ]0;molly@ip-10-10-50-139: ~[01;32mmolly@ip-10-10-50-139[00m:[01;34m~[00m$ exit
 logout
 Connection to hydra.thm closed.
