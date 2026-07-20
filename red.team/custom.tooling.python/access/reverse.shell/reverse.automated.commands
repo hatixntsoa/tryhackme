@@ -13,7 +13,7 @@ See "man sudo_root" for details.
 dashboard.php			      login.php
 www-data@python:/var/www/html/labs/lab4$ [Kwww-data@python:/var/www/html/labs/lab4$ [K[?2004hwww-data@python:/var/www/html/labs/lab4$ cat [7m6470e394cbf6dab6a91682cc8585059b.txt[27m[7mcat [27m6470e394cbf6dab6a91682cc8585059b.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat 6470e394cbf6dab6a91682cc8585059b.txt
 [K<labs/lab4$ cat 6470e394cbf6dab6a91682cc8585059b.txt
-[KTHM{6470e394cbf6dab6a91682cc8585059b}www-data@python:/var/www/html/labs/lab4$ [KTHM{6470e394cbf6dab6a91682cc8585059b}www-data@python:/var/www/html/labs/lab4$ [K[?2004hTHM{6470e394cbf6dab6a91682cc8585059b}www-data@python:/var/www/html/labs/lab4$ exit[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hexit
+[KTHM{REDACTED}www-data@python:/var/www/html/labs/lab4$ [KTHM{REDACTED}www-data@python:/var/www/html/labs/lab4$ [K[?2004hTHM{6470e394cbf6dab6a91682cc8585059b}www-data@python:/var/www/html/labs/lab4$ exit[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hexit
 [Kexit
 [K[K[?2004he[K[?2004lexit
 [K[?2004hexit[?2004l[K[?2004hexit

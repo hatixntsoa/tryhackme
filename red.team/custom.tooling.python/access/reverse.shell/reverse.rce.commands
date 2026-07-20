@@ -12,7 +12,7 @@ See "man sudo_root" for details.
 [Kexecute.php  flag.txt  index.php
 www-data@python:/var/www/html/labs/lab3$ [Kwww-data@python:/var/www/html/labs/lab3$ [K[?2004hwww-data@python:/var/www/html/labs/lab3$ cat flag.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag.txt
 [Kcat flag.txt
-[KTHM{basic_exploit_using_python}www-data@python:/var/www/html/labs/lab3$ [KTHM{basic_exploit_using_python}www-data@python:/var/www/html/labs/lab3$ [K[?2004hTHM{basic_exploit_using_python}www-data@python:/var/www/html/labs/lab3$ cd ..[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd ..
+[KTHM{REDACTED}www-data@python:/var/www/html/labs/lab3$ [KTHM{REDACTED}www-data@python:/var/www/html/labs/lab3$ [K[?2004hTHM{basic_exploit_using_python}www-data@python:/var/www/html/labs/lab3$ cd ..[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd ..
 [Kcd ..
 [Kwww-data@python:/var/www/html/labs$ [Kwww-data@python:/var/www/html/labs$ [K[?2004hwww-data@python:/var/www/html/labs$ ls[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls
 [Kls
