@@ -1017,7 +1017,7 @@ drwxr-xr-x  4 root root 4096 Oct 22  2024 [38;2;121;190;255msnap[0m
 [?2004lnano /etc/ssh/sshd_config
 exit
 ll -h /var/log
-echo "THM{note_to_remember}" >> notes.txt
+echo "THM{REDACTED}" >> notes.txt
 apt install auditd
 cd /etc/audit/
 ls
