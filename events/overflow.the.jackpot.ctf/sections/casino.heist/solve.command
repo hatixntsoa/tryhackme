@@ -43,7 +43,7 @@ Script started on 2026-09-26 23:59:10+03:00 [COMMAND="python3 solve.py stolen_ja
         0020  10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10   |................|
 
 ==================================================
-FLAG: THM{J@ckP05_R0bb3ry_VIA_pYth0nN}
+FLAG: THM{REDACTED}
 ==================================================
 
 Script done on 2026-09-26 23:59:13+03:00 [COMMAND_EXIT_CODE="0"]
