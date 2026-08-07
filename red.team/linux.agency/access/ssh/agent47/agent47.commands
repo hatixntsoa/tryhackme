@@ -48,14 +48,14 @@ Password:
 ]0;mission2@linuxagency: ~[01;32mmission2@linuxagency[00m:[01;34m~[00m$ ls
 flag.txt
 ]0;mission2@linuxagency: ~[01;32mmission2@linuxagency[00m:[01;34m~[00m$ cat flag.txt
-mission3{ab1e1ae5cba688340825103f70b0f976}
+mission3{REDACTED}
 ]0;mission2@linuxagency: ~[01;32mmission2@linuxagency[00m:[01;34m~[00m$ dsu [K[K[K[Ksu mission3
 Password: 
 ]0;mission3@linuxagency: /home/mission2[01;32mmission3@linuxagency[00m:[01;34m/home/mission2[00m$ cd
 ]0;mission3@linuxagency: ~[01;32mmission3@linuxagency[00m:[01;34m~[00m$ ls
 flag.txt
 ]0;mission3@linuxagency: ~[01;32mmission3@linuxagency[00m:[01;34m~[00m$ cat flag.txt 
-mission4{264a7eeb920f80b3ee9665fafb7ff92d}I am really sorry man the flag is stolen by some thief's.
+mission4{REDACTED}I am really sorry man the flag is stolen by some thief's.
 ]0;mission3@linuxagency: ~[01;32mmission3@linuxagency[00m:[01;34m~[00m$ ls -al
 total 28
 drwxr-x---  3 mission3 mission3 4096 Jan 12  2021 [0m[01;34m.[0m
@@ -479,7 +479,7 @@ flag.txt
 ]0;mission3@linuxagency: ~[01;32mmission3@linuxagency[00m:[01;34m~[00m$ cat gl
 cat: gl: No such file or directory
 ]0;mission3@linuxagency: ~[01;32mmission3@linuxagency[00m:[01;34m~[00m$ cat flag.txt 
-mission4{264a7eeb920f80b3ee9665fafb7ff92d}I am really sorry man the flag is stolen by some thief's.
+mission4{REDACTED}I am really sorry man the flag is stolen by some thief's.
 ]0;mission3@linuxagency: ~[01;32mmission3@linuxagency[00m:[01;34m~[00m$ cd mi[Kcd ..
 ]0;mission3@linuxagency: /home[01;32mmission3@linuxagency[00m:[01;34m/home[00m$ cd mission4
 bash: cd: mission4: Permission denied
@@ -549,7 +549,7 @@ ls: cannot open directory '.': Permission denied
 ./flag:
 flag.txt
 ]0;mission4@linuxagency: ~[01;32mmission4@linuxagency[00m:[01;34m~[00m$ cat flag/flag.txt 
-mission5{bc67906710c3a376bcc7bd25978f62c0}
+mission5{REDACTED}
 ]0;mission4@linuxagency: ~[01;32mmission4@linuxagency[00m:[01;34m~[00m$ su mission5
 Password: 
 ]0;mission5@linuxagency: /home/mission4[01;32mmission5@linuxagency[00m:[01;34m/home/mission4[00m$ cd
@@ -563,7 +563,7 @@ lrwxrwxrwx  1 mission5 mission5    9 Jan 12  2021 [01;36m.bash_history[0m -> 
 -r--------  1 mission5 mission5   43 Jan 12  2021 .flag.txt
 -rw-r--r--  1 mission5 mission5  807 Jan 12  2021 .profile
 ]0;mission5@linuxagency: ~[01;32mmission5@linuxagency[00m:[01;34m~[00m$ cat .flag.txt 
-mission6{1fa67e1adc244b5c6ea711f0c9675fde}
+mission6{REDACTED}
 ]0;mission5@linuxagency: ~[01;32mmission5@linuxagency[00m:[01;34m~[00m$ su mission6
 Password: 
 ]0;mission6@linuxagency: /home/mission5[01;32mmission6@linuxagency[00m:[01;34m/home/mission5[00m$ cd
@@ -577,7 +577,7 @@ lrwxrwxrwx  1 mission6 mission6    9 Jan 12  2021 [01;36m.bash_history[0m -> 
 drwxr-xr-x  2 mission6 mission6 4096 Jan 12  2021 [01;34m.flag[0m
 -rw-r--r--  1 mission6 mission6  807 Jan 12  2021 .profile
 ]0;mission6@linuxagency: ~[01;32mmission6@linuxagency[00m:[01;34m~[00m$ cat .flag/flag.txt 
-mission7{53fd6b2bad6e85519c7403267225def5}
+mission7{REDACTED}
 ]0;mission6@linuxagency: ~[01;32mmission6@linuxagency[00m:[01;34m~[00m$ su mission7
 Password: 
 bash: /home/mission6/.bashrc: Permission denied
@@ -600,7 +600,7 @@ mission7@linuxagency:/home$ cd mission7
 mission7@linuxagency:/home/mission7$ ls
 flag.txt
 mission7@linuxagency:/home/mission7$ cat flag.txt 
-mission8{3bee25ebda7fe7dc0a9d2f481d10577b}
+mission8{REDACTED}
 mission7@linuxagency:/home/mission7$ su mission8
 Password: 
 ]0;mission8@linuxagency: /home/mission7[01;32mmission8@linuxagency[00m:[01;34m/home/mission7[00m$ cd
@@ -740,7 +740,7 @@ fi
 [01;34mboot[0m   [01;34metc[0m       [01;36minitrd.img[0m      [01;34mlib64[0m       [01;34mmnt[0m    [01;34mroot[0m  [01;34msnap[0m  [01;34msys[0m       [01;34mvar[0m
 [01;34mcdrom[0m  flag.txt  [01;36minitrd.img.old[0m  [01;34mlost+found[0m  [01;34mopt[0m    [01;34mrun[0m   [01;34msrv[0m   [30;42mtmp[0m       [01;36mvmlinuz[0m
 ]0;mission8@linuxagency: /[01;32mmission8@linuxagency[00m:[01;34m/[00m$ cat flag.txt 
-mission9{ba1069363d182e1c114bef7521c898f5}
+mission9{REDACTED}
 ]0;mission8@linuxagency: /[01;32mmission8@linuxagency[00m:[01;34m/[00m$ su mission9
 Password: 
 ]0;mission9@linuxagency: /[01;32mmission9@linuxagency[00m:[01;34m/[00m$ ls-[K[K[Kcd
@@ -18079,7 +18079,7 @@ flag.txt
 ]0;mission10@linuxagency: ~[01;32mmission10@linuxagency[00m:[01;34m~[00m$ find folder -name flag.txt -type f
 folder/L4D8/L3D7/L2D2/L1D10/flag.txt
 ]0;mission10@linuxagency: ~[01;32mmission10@linuxagency[00m:[01;34m~[00m$ cat folder/L4D8/L3D7/L2D2/L1D10/flag.txt
-mission11{db074d9b68f06246944b991d433180c0}
+mission11{REDACTED}
 ]0;mission10@linuxagency: ~[01;32mmission10@linuxagency[00m:[01;34m~[00m$ su mission11
 Password: 
 ]0;mission11@linuxagency: /home/mission10[01;32mmission11@linuxagency[00m:[01;34m/home/mission10[00m$ cd
@@ -18115,11 +18115,11 @@ Password:
 ]0;mission13@linuxagency: ~[01;32mmission13@linuxagency[00m:[01;34m~[00m$ ls -a
 [0m[01;34m.[0m  [01;34m..[0m  [01;36m.bash_history[0m  .bashrc  flag.txt  [01;34m.local[0m  .profile  .viminfo
 ]0;mission13@linuxagency: ~[01;32mmission13@linuxagency[00m:[01;34m~[00m$ cat flag.txt 
-bWlzc2lvbjE0e2Q1OThkZTk1NjM5NTE0Yjk5NDE1MDc2MTdiOWU1NGQyfQo=
+REDACTED
 ]0;mission13@linuxagency: ~[01;32mmission13@linuxagency[00m:[01;34m~[00m$ cat flag.txt | base32 -d
 base32: invalid input
 ]0;mission13@linuxagency: ~[01;32mmission13@linuxagency[00m:[01;34m~[00m$ cat flag.txt | base32 -d[1P -d[1P -d6 -d4 -d
-mission14{d598de95639514b9941507617b9e54d2}
+mission14{REDACTED}
 ]0;mission13@linuxagency: ~[01;32mmission13@linuxagency[00m:[01;34m~[00m$ su mission14
 Password: 
 ]0;mission14@linuxagency: /home/mission13[01;32mmission14@linuxagency[00m:[01;34m/home/mission13[00m$ cd
@@ -18132,7 +18132,7 @@ lrwxrwxrwx  1 mission14 mission14    9 Jan 12  2021 [01;36m.bash_history[0m ->
 -r--------  1 mission14 mission14  345 Jan 12  2021 flag.txt
 -rw-r--r--  1 mission14 mission14  807 Jan 12  2021 .profile
 ]0;mission14@linuxagency: ~[01;32mmission14@linuxagency[00m:[01;34m~[00m$ cat flag.txt 
-01101101011010010111001101110011011010010110111101101110001100010011010101111011011001100110001100110100001110010011000100110101011001000011100000110001001110000110001001100110011000010110010101100110011001100011000000110001001100010011100000110101011000110011001100110101001101000011011101100110001100100011010100110101001110010011011001111101
+REDACTED
 ]0;mission14@linuxagency: ~[01;32mmission14@linuxagency[00m:[01;34m~[00m$ su mission15
 Password: 
 ]0;mission15@linuxagency: /home/mission14[01;32mmission15@linuxagency[00m:[01;34m/home/mission14[00m$ cd
@@ -18145,11 +18145,11 @@ lrwxrwxrwx  1 mission15 mission15    9 Jan 12  2021 [01;36m.bash_history[0m ->
 -r--------  1 mission15 mission15   87 Jan 12  2021 flag.txt
 -rw-r--r--  1 mission15 mission15  807 Jan 12  2021 .profile
 ]0;mission15@linuxagency: ~[01;32mmission15@linuxagency[00m:[01;34m~[00m$ cat flag.txt 
-6D697373696F6E31367B38383434313764343030333363346332303931623434643763323661393038657D
+REDACTED
 ]0;mission15@linuxagency: ~[01;32mmission15@linuxagency[00m:[01;34m~[00m$ cat flag.txt | base32 -d
 ðbase32: invalid input
 ]0;mission15@linuxagency: ~[01;32mmission15@linuxagency[00m:[01;34m~[00m$ cat flag.txt | xxd -r -p
-mission16{884417d40033c4c2091b44d7c26a908e}]0;mission15@linuxagency: ~[01;32mmission15@linuxagency[00m:[01;34m~[00m$ 
+mission16{REDACTED}]0;mission15@linuxagency: ~[01;32mmission15@linuxagency[00m:[01;34m~[00m$ 
 ]0;mission15@linuxagency: ~[01;32mmission15@linuxagency[00m:[01;34m~[00m$ su missioin[K[Kn1w[K6
 Password: 
 ]0;mission16@linuxagency: /home/mission15[01;32mmission16@linuxagency[00m:[01;34m/home/mission15[00m$ cs
@@ -18357,7 +18357,7 @@ lrwxrwxrwx  1 mission22 mission22    9 Jan 12  2021 [01;36m.bash_history[0m ->
 -rw-r--r--  1 mission22 mission22  807 Jan 12  2021 .profile
 -rw-------  1 mission22 mission22  147 Nov  1 09:41 .python_history
 ]0;mission22@linuxagency: ~[01;32mmission22@linuxagency[00m:[01;34m~[00m$ cat flag.txt 
-mission23{3710b9cb185282e3f61d2fd8b1b4ffea}
+mission23{REDACTED}
 ]0;mission22@linuxagency: ~[01;32mmission22@linuxagency[00m:[01;34m~[00m$ su mission23
 Password: 
 ]0;mission23@linuxagency: /home/mission22[01;32mmission23@linuxagency[00m:[01;34m/home/mission22[00m$ cd
@@ -19626,7 +19626,7 @@ lrwxrwxrwx  1 mission25 mission25    9 Jan 12  2021 [01;36m.bash_history[0m ->
 drwxr-xr-x  3 mission25 mission25 4096 Jan 12  2021 [01;34m.local[0m
 -rw-r--r--  1 mission25 mission25  807 Jan 12  2021 .profile
 ]0;mission25@linuxagency: ~[01;32mmission25@linuxagency[00m:[01;34m~[00m$ cat flag.txt 
-mission26{cb6ce977c16c57f509e9f8462a120f00}
+mission26{REDACTED}
 ]0;mission25@linuxagency: ~[01;32mmission25@linuxagency[00m:[01;34m~[00m$ su mission26
 Password: 
 ]0;mission26@linuxagency: /home/mission25[01;32mmission26@linuxagency[00m:[01;34m/home/mission25[00m$ cd

@@ -22,7 +22,7 @@ lrwxrwxrwx  1 dalia dalia    9 Jan 12  2021 .bash_history -> /dev/null
 -rw-r--r--  1 dalia dalia  807 Jan 12  2021 .profile
 dalia@linuxagency:~$ [Kdalia@linuxagency:~$ [K[?2004hdalia@linuxagency:~$ cat fl     [Kag.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag.txt
 [Kcat flag.txt[Kcat flag.txt[Kcat flag.txt
-dalia{4a94a7a7bb4a819a63a33979926c77dc}
+dalia{REDACTED}
 dalia@linuxagency:~$ [Kdalia@linuxagency:~$ [K[?2004hdalia@linuxagency:~$ exo[Kport TERM=xterm[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hexport TERM=xterm
 [Kexport TERM=xterm[Kexport TERM=xterm[Kexport TERM=xterm
 dalia@linuxagency:~$ [Kdalia@linuxagency:~$ [K[?2004hdalia@linuxagency:~$ sudo -l[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsudo -l
@@ -89,7 +89,7 @@ drwxr-xr-x  3 silvio silvio 4096 Jan 12  2021 [01;34m.local[0m
 -rw-r--r--  1 silvio silvio  807 Jan 12  2021 .profile
 ]0;silvio@linuxagency: ~silvio@linuxagency:~$ [K]0;silvio@linuxagency: ~silvio@linuxagency:~$ [K[?2004h]0;silvio@linuxagency: ~silvio@linuxagency:~$ cat fl      [Kag.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag.txt
 [Kcat flag.txt
-[Ksilvio{657b4d058c03ab9988875bc937f9c2ef}
+[Ksilvio{REDACTED}
 ]0;silvio@linuxagency: ~silvio@linuxagency:~$ [K]0;silvio@linuxagency: ~silvio@linuxagency:~$ [K[?2004h]0;silvio@linuxagency: ~silvio@linuxagency:~$ echo $SEHLL[K[K[K[KHELL[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hecho $SHELL
 [Kecho $SHELL
 [K/bin/bash
@@ -125,7 +125,7 @@ drwxr-xr-x  3 reza reza 4096 Jan 12  2021 .local
 -rw-r--r--  1 reza reza  807 Jan 12  2021 .profile
 $ [K$ [K[?2004h$ cat fl        [Kag.txt[C[C[?2004l[C[C[K[?2004hcat flag.txt
 [Kcat flag.txt
-[Kreza{2f1901644eda75306f3142d837b80d3e}
+[Kreza{REDACTED}
 $ [K$ [K[?2004h$ sudo -l[C[C[?2004l[C[C[K[?2004hsudo -l
 [Ksudo -l
 [KMatching Defaults entries for reza on linuxagency:
@@ -180,10 +180,10 @@ drwxr-xr-x  3 jordan jordan 4096 Jan 12  2021 [01;34m.local[0m
 -rw-------  1 jordan jordan    0 Jan 12  2021 .python_history
 ]0;jordan@linuxagency: ~jordan@linuxagency:~$ [K]0;jordan@linuxagency: ~jordan@linuxagency:~$ [K[?2004h]0;jordan@linuxagency: ~jordan@linuxagency:~$ cat flag.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag.txt
 [Kcat flag.txt
-[K}3c3e9f8796493b98285b9c13c3b4cbcf{nadroj
+[K}REDACTED{nadroj
 ]0;jordan@linuxagency: ~jordan@linuxagency:~$ [K]0;jordan@linuxagency: ~jordan@linuxagency:~$ [K[?2004h]0;jordan@linuxagency: ~jordan@linuxagency:~$ cat flag.txt | rev[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag.txt | rev
 [Kcat flag.txt | rev
-[Kjordan{fcbc4b3c31c9b58289b3946978f9e3c3}
+[Kjordan{REDACTED}
 ]0;jordan@linuxagency: ~jordan@linuxagency:~$ [K]0;jordan@linuxagency: ~jordan@linuxagency:~$ [K[?2004h]0;jordan@linuxagency: ~jordan@linuxagency:~$ sudo -l[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsudo -l
 [Ksudo -l
 [KMatching Defaults entries for jordan on linuxagency:
@@ -243,7 +243,7 @@ lrwxrwxrwx  1 ken  ken     9 Jan 12  2021 .bash_history -> /dev/null
 -rw-r--r--  1 ken  ken   807 Jan 12  2021 .profile
 $ [K$ [K[?2004h$ cat flag.txt[C[C[?2004l[C[C[K[?2004hcat flag.txt
 [Kcat flag.txt
-[Kken{4115bf456d1aaf012ed4550c418ba99f}
+[Kken{REDACTED}
 $ [K$ [K[?2004h$ sudo -l[C[C[?2004l[C[C[K[?2004hsudo -l
 [Ksudo -l
 [KMatching Defaults entries for ken on linuxagency:

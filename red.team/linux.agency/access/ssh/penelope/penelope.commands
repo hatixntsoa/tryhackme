@@ -28,7 +28,7 @@ drwx------  2 penelope penelope  4096 Nov  9 01:11 [01;34m.cache[0m
 drwx------  3 penelope penelope  4096 Jan 12  2021 [01;34m.gnupg[0m
 -rw-r--r--  1 penelope penelope   807 Jan 12  2021 .profile
 ]0;penelope@linuxagency: ~[01;32mpenelope@linuxagency[00m:[01;34m~[00m$ cat flag.txt 
-penelope{2da1c2e9d2bd0004556ae9e107c1d222}
+penelope{REDACTED}
 ]0;penelope@linuxagency: ~[01;32mpenelope@linuxagency[00m:[01;34m~[00m$ ls -l[Kal /home/maya
 ls: cannot open directory '/home/maya': Permission denied
 ]0;penelope@linuxagency: ~[01;32mpenelope@linuxagency[00m:[01;34m~[00m$ LFILE=/home/maya/flag.txt
@@ -179,7 +179,7 @@ drwxr-xr-x 2 root root 4096 Jan 12  2021 [01;34m.ssh[0m
 -rw-r--r-- 1 root root  204 Jan 12  2021 success.txt
 -r-------- 1 root root   39 Jan 12  2021 user.txt
 ]0;root@ec96850005d6: /root[01;32mroot@ec96850005d6[00m:[01;34m/root[00m# cat user.txt 
-user{620fb94d32470e1e9dcf8926481efc96}
+user{REDACTED}
 ]0;root@ec96850005d6: /root[01;32mroot@ec96850005d6[00m:[01;34m/root[00m# cd .ssh
 ]0;root@ec96850005d6: /root/.ssh[01;32mroot@ec96850005d6[00m:[01;34m/root/.ssh[00m# ls -al
 total 8
@@ -262,7 +262,7 @@ https://twitter.com/0z09e
 https://twitter.com/xyan1d3
 https://github.com/xyan1d3
 # cat root.txt
-root{62ca2110ce7df377872dd9f0797f8476}
+root{REDACTED}
 # exit
 ]0;root@ec96850005d6: /tmp[01;32mroot@ec96850005d6[00m:[01;34m/tmp[00m# exit
 exit
