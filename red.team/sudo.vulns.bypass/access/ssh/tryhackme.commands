@@ -23,7 +23,7 @@ root
 ]0;root@sudo-privesc: /root[01;32mroot@sudo-privesc[00m:[01;34m/root[00m# ls
 root.txt
 ]0;root@sudo-privesc: /root[01;32mroot@sudo-privesc[00m:[01;34m/root[00m# cat root.txt 
-THM{l33t_s3cur1ty_bypass}
+THM{REDACTED}
 ]0;root@sudo-privesc: /root[01;32mroot@sudo-privesc[00m:[01;34m/root[00m# exit
 exit
 ]0;tryhackme@sudo-privesc: ~[01;32mtryhackme@sudo-privesc[00m:[01;34m~[00m$ exit
