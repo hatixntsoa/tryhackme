@@ -36,7 +36,7 @@ Last login: Sat Sep 26 21:16:39 2026 from 10.100.10.18
 [?2004h]0;hop1@peri-ubuntu: ~[01;32mhop1@peri-ubuntu[00m:[01;34m~[00m$ ls
 [?2004lflag.txt
 [?2004h]0;hop1@peri-ubuntu: ~[01;32mhop1@peri-ubuntu[00m:[01;34m~[00m$ cat flag.txt
-[?2004lTHM{Connecting.via.a.network.VPN}
+[?2004lTHM{REDACTED}
 [?2004h]0;hop1@peri-ubuntu: ~[01;32mhop1@peri-ubuntu[00m:[01;34m~[00m$ exit
 [?2004llogout
 Connection to network.room.guide.thm closed.
