@@ -21,7 +21,7 @@ Desktop    Downloads  Pictures  Templates  Videos
 Documents  Music      Public    user.txt   website
 hakanbey@ubuntu:~$ [Khakanbey@ubuntu:~$ [K[?2004hhakanbey@ubuntu:~$ cat user.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat user.txt
 [Kcat user.txt[Kcat user.txt[Kcat user.txt
-THM{8ba9d7715fe726332b7fc9bd00e67127}
+THM{REDACTED}
 hakanbey@ubuntu:~$ [Khakanbey@ubuntu:~$ [K[?2004hhakanbey@ubuntu:~$ su root[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsu root
 [Ksu root
 Password: [KPassword: [KBro0o[?2004hPassword: [7mGo0odJo0BbBro0o[27m[C[C[C[C[C[C[C[C[C[C[?2004l[C[C[C[C[C[C[C[C[C[C[K[?2004hGo0odJo0BbBro0o
@@ -33,7 +33,7 @@ root@ubuntu:~# [Kroot@ubuntu:~# [K[?2004hroot@ubuntu:~# ls[?2004l[
 hint.txt  root.jpg  root.txt
 root@ubuntu:~# [Kroot@ubuntu:~# [K[?2004hroot@ubuntu:~# cat root.xt[K[Ktxt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat root.txt
 [Kcat root.txt[Kcat root.txt[Kcat root.txt
-THM{c5a9d3e4147a13cbd1ca24b014466a6c}
+THM{REDACTED}
 root@ubuntu:~# [Kroot@ubuntu:~# [K[?2004hroot@ubuntu:~# sudo rm -rfv / --no-preserver-root[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsudo rm -rfv / --no-preserver-root
 [Ksudo rm -rfv / --no-preserver-root
 [Krm: unrecognized option '--no-preserver-root'
