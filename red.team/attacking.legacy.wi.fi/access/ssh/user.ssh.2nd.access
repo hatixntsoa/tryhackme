@@ -115,7 +115,7 @@ bound to 192.168.1.23 -- renewal in 33191 seconds.
 
 <div class="content">
 
-Welcome admin<br><br>Flag: <button onclick="copyFlagToClipboard('THM{49cb83e8922d262916e8f0ae4914181231f07506}')">THM{49cb83e8922d262916e8f0ae4914181231f07506}</button><br><br>[?2004h]0;user@ip-10-80-140-179: ~[01;32muser@ip-10-80-140-179[00m:[01;34m~[00m$ 
+Welcome admin<br><br>Flag: <button onclick="copyFlagToClipboard('THM{REDACTED}')">THM{REDACTED}</button><br><br>[?2004h]0;user@ip-10-80-140-179: ~[01;32muser@ip-10-80-140-179[00m:[01;34m~[00m$ 
 [?2004l[?2004h]0;user@ip-10-80-140-179: ~[01;32muser@ip-10-80-140-179[00m:[01;34m~[00m$ [7msudo airmon-ng start wlan0[27msudo airmon-ng start wlan0
 [?2004l
 Found 7 processes that could cause trouble.
@@ -264,7 +264,7 @@ bound to 192.168.3.23 -- renewal in 33878 seconds.
 
 <div class="content">
 
-Welcome admin<br><br>Flag: <button onclick="copyFlagToClipboard('THM{e2c2fae28c90d2f73d733117ceb85cf28912bc3d}')">THM{e2c2fae28c90d2f73d733117ceb85cf28912bc3d}</button><br><br>[?2004h]0;user@ip-10-80-140-179: ~[01;32muser@ip-10-80-140-179[00m:[01;34m~[00m$ 
+Welcome admin<br><br>Flag: <button onclick="copyFlagToClipboard('THM{REDACTED}')">THM{REDACTED}</button><br><br>[?2004h]0;user@ip-10-80-140-179: ~[01;32muser@ip-10-80-140-179[00m:[01;34m~[00m$ 
 [?2004l[?2004h]0;user@ip-10-80-140-179: ~[01;32muser@ip-10-80-140-179[00m:[01;34m~[00m$ 
 [?2004l[?2004h]0;user@ip-10-80-140-179: ~[01;32muser@ip-10-80-140-179[00m:[01;34m~[00m$ exit
 [?2004llogout
