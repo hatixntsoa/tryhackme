@@ -41,7 +41,7 @@ wp-activate.php  wp-cron.php	       wp-settings.php
 wp-admin	 wp-includes	       wp-signup.php
 www-data@ubuntu:/var/www/html$ [Kwww-data@ubuntu:/var/www/html$ [K[?2004hwww-data@ubuntu:/var/www/html$ cat ww   [K[K[K[7mwwe3bbfla4g.txt[27m[7mcat [27mwwe3bbfla4g.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat wwe3bbfla4g.txt
 [Kcat wwe3bbfla4g.txt
-[KTHM{343a7e2064a1d992c01ee201c346edff}
+[KTHM{REDACTED}
 www-data@ubuntu:/var/www/html$ [Kwww-data@ubuntu:/var/www/html$ [K[?2004hwww-data@ubuntu:/var/www/html$ cd /home[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd /home
 [Kcd /home
 www-data@ubuntu:/home$ [Kwww-data@ubuntu:/home$ [K[?2004hwww-data@ubuntu:/home$ ls[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls
