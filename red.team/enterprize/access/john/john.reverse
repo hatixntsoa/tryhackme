@@ -18,7 +18,7 @@ syntax:
 user.txt
 john$ [Kjohn$ [K[?2004hjohn$ cat user.txt[C[C[C[C[C[C[?2004l[C[C[C[C[C[C[K[?2004hcat user.txt
 [Kcat user.txt
-THM{a99acf52687be464db48eca3b3359572}
+THM{REDACTED}
 john$ [Kjohn$ [Kr/nfs /mnt[?2004hjohn$ [7mmount -t nfs localhost:/var/nfs /mnt[27m[C[C[C[C[C[C[?2004l[C[C[C[C[C[C[K[?2004hmount -t nfs localhost:/var/nfs /mnt
 [Kmount -t nfs localhost:/var/nfs /mnt
 mount: only root can use "--types" option
