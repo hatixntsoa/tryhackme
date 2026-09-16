@@ -69,7 +69,7 @@ User h4rdy may run the following commands on fortress:
 ]0;h4rdy@fortress: ~h4rdy@fortress:~$ ls /home/j4x0n
 endgame.txt  user.txt
 ]0;h4rdy@fortress: ~h4rdy@fortress:~$ sudo -u j4x0n /bin/cat /home/j4x0n/user/txt[K[K[K[K.txt
-84589a1bb8a932e46643b242a55489c0
+REDACTED
 ]0;h4rdy@fortress: ~h4rdy@fortress:~$ sudo -u j4x0n /bin/cat /home/j4x0n/user.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cls /home/j4x0n[Kls -al ls 
 ls: cannot access '/home/j4x0nls': No such file or directory
 ls: cannot access 'ls': No such file or directory
