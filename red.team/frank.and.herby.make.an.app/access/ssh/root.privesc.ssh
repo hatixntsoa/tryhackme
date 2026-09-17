@@ -166,7 +166,7 @@ boot  dev    home  lib32  libx32  media       opt  root  sbin  srv   tmp  var
 root@hostmount:/# ls /host/root
 root.txt  snap
 root@hostmount:/# cat /host/root/root.txt
-THM{M1cr0K8s_13_FUN}
+THM{REDACTED}
 root@hostmount:/# exit
 exit
 ]0;frank@dev-01: ~[01;32mfrank@dev-01[00m:[01;34m~[00m$ exit

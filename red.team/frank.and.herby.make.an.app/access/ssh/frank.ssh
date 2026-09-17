@@ -33,7 +33,7 @@ Last login: Fri Oct 29 10:47:08 2021 from 192.168.120.38
 ]0;frank@dev-01: ~[01;32mfrank@dev-01[00m:[01;34m~[00m$ ls
 [0m[01;34mrepos[0m  [01;34msnap[0m  user.txt
 ]0;frank@dev-01: ~[01;32mfrank@dev-01[00m:[01;34m~[00m$ cat user.txt
-THM{F@nkth3T@nk}
+THM{REDACTED}
 ]0;frank@dev-01: ~[01;32mfrank@dev-01[00m:[01;34m~[00m$ exit
 logout
 Connection to frank.and.herby.make.an.app.thm closed.
