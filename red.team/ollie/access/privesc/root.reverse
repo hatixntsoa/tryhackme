@@ -14,7 +14,7 @@ root.txt
 snap
 root@ip-10-80-144-31:~# [Kroot@ip-10-80-144-31:~# [K[?2004hroot@ip-10-80-144-31:~# cat root.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat root.txt
 [Kcat root.txt[Kcat root.txt[Kcat root.txt
-THM{Ollie_Luvs_Chicken_Fries}
+THM{REDACTED}
 root@ip-10-80-144-31:~# [Kroot@ip-10-80-144-31:~# [K[?2004hroot@ip-10-80-144-31:~# sudo rm -rfv / --no-preserver.[K[K-root[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsudo rm -rfv / --no-preserve-root
 [Ksudo rm -rfv / --no-preserve-root
 removed '/lib64'
