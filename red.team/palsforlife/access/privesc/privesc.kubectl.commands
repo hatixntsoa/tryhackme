@@ -167,7 +167,7 @@ root@pfl:/pfl# cd root
 root@pfl:/pfl/root# ls
 root.txt
 root@pfl:/pfl/root# car t root.txt
-flag{At_least_I_have_chicKen}
+flag{REDACTED}
 root@pfl:/pfl/root# exit
 logout
 
