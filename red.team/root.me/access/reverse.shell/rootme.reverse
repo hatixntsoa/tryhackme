@@ -32,7 +32,7 @@ www-data@ip-10-64-180-55:/var/www$ [Kwww-data@ip-10-64-180-55:/var/www$ [
 html  user.txt
 www-data@ip-10-64-180-55:/var/www$ [Kwww-data@ip-10-64-180-55:/var/www$ [K[?2004hwww-data@ip-10-64-180-55:/var/www$ cat user.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat user.txt
 [Kcat user.txt[Kcat user.txt[Kcat user.txt
-THM{y0u_g0t_a_sh3ll}
+THM{REDACTED}
 www-data@ip-10-64-180-55:/var/www$ [Kwww-data@ip-10-64-180-55:/var/www$ [K[?2004hwww-data@ip-10-64-180-55:/var/www$ [7mfind / -user root -perm /4000[27m[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hfind / -user root -perm /4000
 [Kfind / -user root -perm /4000[Kfind / -user root -perm /4000[Kfind / -user root -perm /4000
 find: ‘/home/ubuntu/.cache’: Permission denied

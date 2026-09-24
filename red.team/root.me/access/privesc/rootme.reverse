@@ -79,7 +79,7 @@ www-data@ip-10-64-180-55:/var/www/html/uploads$ [Kwww-data@ip-10-64-180-55:/
 root.txt  [0m[01;34msnap[0m
 ]0;root@ip-10-64-180-55: /rootroot@ip-10-64-180-55:/root# [K]0;root@ip-10-64-180-55: /rootroot@ip-10-64-180-55:/root# [K[?2004h]0;root@ip-10-64-180-55: /rootroot@ip-10-64-180-55:/root# cat root.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat root.txt
 [Kcat root.txt[Kcat root.txt[Kcat root.txt
-THM{pr1v1l3g3_3sc4l4t10n}
+THM{REDACTED}
 ]0;root@ip-10-64-180-55: /rootroot@ip-10-64-180-55:/root# [K]0;root@ip-10-64-180-55: /rootroot@ip-10-64-180-55:/root# [K[?2004h]0;root@ip-10-64-180-55: /rootroot@ip-10-64-180-55:/root# ls -a[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls -a
 [Kls -a[Kls -a[Kls -a
 [0m[01;34m.[0m   .bashrc  [01;34m.gnupg[0m  .profile  .viminfo  [01;34msnap[0m
