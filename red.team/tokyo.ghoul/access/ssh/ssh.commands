@@ -39,7 +39,7 @@ jail.py  user.txt
 kamishiro@vagrant:~$ cat user.txtr
 cat: user.txtr: No such file or directory
 kamishiro@vagrant:~$ cat user.txt
-e6215e25c0783eb4279693d9f073594a
+REDACTED
 kamishiro@vagrant:~$ sudo /usr/bin/python3 /home/kamishiro/jail.py
 [sudo] password for kamishiro: 
 Hi! Welcome to my world kaneki
@@ -49,7 +49,7 @@ What ? You gonna stand like a chicken ? fight me Kaneki
 root@vagrant:~# cd
 root@vagrant:~# cd /root
 root@vagrant:/root# cat root.txt
-9d790bb87898ca66f724ab05a9e6000b
+REDACTED
 root@vagrant:/root# sudo [K[K[K[K[Kexit
 exit
 No Kaneki you are so dead
