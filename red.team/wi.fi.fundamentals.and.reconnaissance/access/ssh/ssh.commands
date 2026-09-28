@@ -198,7 +198,7 @@ bound to 192.168.16.23 -- renewal in 33309 seconds.
 
 <div class="content">
 
-Welcome admin<br><br>Flag: <button onclick="copyFlagToClipboard('THM{0e6521916c3adf08e5b6830f6675351e4eebec92}')">THM{0e6521916c3adf08e5b6830f6675351e4eebec92}</button><br><br>[?2004h]0;user@ip-10-81-132-106: ~[01;32muser@ip-10-81-132-106[00m:[01;34m~[00m$ 
+Welcome admin<br><br>Flag: <button onclick="copyFlagToClipboard('THM{REDACTED}')">THM{REDACTED}</button><br><br>[?2004h]0;user@ip-10-81-132-106: ~[01;32muser@ip-10-81-132-106[00m:[01;34m~[00m$ 
 [?2004l[?2004h]0;user@ip-10-81-132-106: ~[01;32muser@ip-10-81-132-106[00m:[01;34m~[00m$ 
 [?2004l[?2004h]0;user@ip-10-81-132-106: ~[01;32muser@ip-10-81-132-106[00m:[01;34m~[00m$ 
 [?2004l[?2004h]0;user@ip-10-81-132-106: ~[01;32muser@ip-10-81-132-106[00m:[01;34m~[00m$ [7msudo airodump-ng --bssid F0:9F:C2:71:22:12 -c 6 -w home2g wlan0mon[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo airodump-ng --bssid F0:9F:C2:71:22:12 -c 6 -w home2g wlan0mon
