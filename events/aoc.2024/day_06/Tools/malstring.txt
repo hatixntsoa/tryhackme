@@ -418,7 +418,7 @@ L$>I
 H[^_]
 HKLM\Software\Microsoft\Windows\CurrentVersion
 ProgramFilesDir
-THM{HiddenClue}
+THM{REDACTED}
 reg query "%s" /v %s
 Registry query executed successfully.
 Failed to execute registry query.

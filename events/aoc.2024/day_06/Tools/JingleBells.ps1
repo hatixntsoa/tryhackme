@@ -56,7 +56,7 @@ function Run-YaraRule {
             Log-EventDataToFile -commandLine $commandLine -yaraResult $result -eventId $eventId -eventTimeCreated $eventTimeCreated -eventRecordID $eventRecordId
             
             # Display warning
-            $warning = "Malicious command detected!THM{GlitchWasHere}"
+            $warning = "Malicious command detected!THM{REDACTED}"
             Show-MessageBox -Message $warning
 
         }
