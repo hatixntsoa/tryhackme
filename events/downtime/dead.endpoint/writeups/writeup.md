@@ -434,7 +434,7 @@ ls -l ~/work/out/
 **Answer, Question 6: What flag appears in the recovered inspection checklist?**
 
 ```text
-THM{R4ns0mw4r3_K3ys_Ar3_M4tt3r_0f_T1m3}
+THM{REDACTED}
 ```
 
 ---
@@ -468,7 +468,7 @@ AES-256-GCM
 
 **Q6: Flag**
 ```text
-THM{R4ns0mw4r3_K3ys_Ar3_M4tt3r_0f_T1m3}
+THM{REDACTED}
 ```
 
 ---
