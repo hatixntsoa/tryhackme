@@ -55,7 +55,7 @@ WinExec
 **Q7: What is the flag?**
 
 ```
-THM{2b3cc75adab999202e1879af542b2c11}
+THM{REDACTED}
 ```
 
 ---
@@ -301,7 +301,7 @@ The flag was recovered from the extracted contents:
 **Q7:**
 
 ```
-THM{2b3cc75adab999202e1879af542b2c11}
+THM{REDACTED}
 ```
 
 ---
@@ -374,5 +374,5 @@ The T1204.002 entry is inferred from the process path and the brief. The memory 
 **Final flag:**
 
 ```
-THM{2b3cc75adab999202e1879af542b2c11}
+THM{REDACTED}
 ```
