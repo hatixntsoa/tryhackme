@@ -221,7 +221,7 @@ T1053.005
 > *What is the flag?*
 > Answer format: `***{***_*****_****_***_****}`
 
-**Approach.** The format hint (`THM{...}` with underscore-separated words) suggests the flag is hidden or encoded inside the second stage. The PowerShell Operational log (Event ID 4104) records the contents of `pipeline-sync.ps1` as executed. This is where the flag appears.
+**Approach.** The format hint (`THM{REDACTED}` with underscore-separated words) suggests the flag is hidden or encoded inside the second stage. The PowerShell Operational log (Event ID 4104) records the contents of `pipeline-sync.ps1` as executed. This is where the flag appears.
 
 **Relevant script block:**
 
@@ -260,7 +260,7 @@ In PowerShell on Windows:
 **Answer:**
 
 ```text
-THM{tH3_Gh0st_w1tH_Th3_M05T}
+THM{REDACTED}
 ```
 
 ---
@@ -383,7 +383,7 @@ T1053.005
 ```
 
 ```text
-THM{tH3_Gh0st_w1tH_Th3_M05T}
+THM{REDACTED}
 ```
 
 ---
