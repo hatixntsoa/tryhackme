@@ -70,7 +70,7 @@ Zend Engine v4.4.26, Copyright (c) Zend Technologies
 [*] rotating worker over HTTP
 [*] stage 3: HTDATA=0x7393ea6690d8 ZIF=0x7393ec666370
 [+] W3 attempt 1
-PROOF: THM{b4ilout_l3aves_th3_h3ap_dang1ing}
+PROOF: THM{REDACTED}
 [?2004h]0;ubuntu@tryhackme-2404: ~/php2shell-bypass-aslr-exp[01;32mubuntu@tryhackme-2404[00m:[01;34m~/php2shell-bypass-aslr-exp[00m$ Read from remote host php2shell.thm: Connection reset by peer
 Connection to php2shell.thm closed.
 client_loop: send disconnect: Broken pipe
