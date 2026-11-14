@@ -296,7 +296,7 @@ type C:\Users\Public\user.txt
 ```
 
 ```
-THM{m4ch1n3k3y_l34k_2_v13wst4t3_rc3}
+THM{REDACTED}
 ```
 
 ---
@@ -491,7 +491,7 @@ nxc smb <DC_IP> -u Administrator -H <NT_HASH> -x 'type C:\Users\Administrator\De
 ```
 
 ```
-THM{3sc1_c3rt_sp00f_2_d0m41n_4dm1n}
+THM{REDACTED}
 ```
 
 ---
