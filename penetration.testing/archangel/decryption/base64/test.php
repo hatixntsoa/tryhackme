@@ -9,7 +9,7 @@
     </button></a> <a href="/test.php?view=/var/www/html/development_testing/mrrobot.php"><button id="secret">Here is a button</button></a><br>
         <?php
 
-	    //FLAG: thm{explo1t1ng_lf1}
+	    //FLAG: thm{REDACTED}
 
             function containsStr($str, $substr) {
                 return strpos($str, $substr) !== false;
