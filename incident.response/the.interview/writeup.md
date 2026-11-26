@@ -55,7 +55,7 @@ support_tech
 
 **Q7 What is the flag?**
 ```text
-THM{H3y_S0_1s_iT_S4f3_T0_SaY_Th3_InterVi3w_W3nT_W3ll?!}
+THM{REDACTED}
 ```
 
 ---
@@ -314,7 +314,7 @@ This is the line that executes the instant the solution is built. Note it is **n
 TechnicalAssessment.csproj
 ```
 
-> **Side note, the decoy flag:** `ReportParser.cs` contains a hard-coded fake "portal" that prints `THM{YOU_THOUGHT_IT_WILL_BE_TH1S_EASY??}`. This is a deliberate red herring. It is **not** the room flag. The real flag is recovered in Phase 8.
+> **Side note, the decoy flag:** `ReportParser.cs` contains a hard-coded fake "portal" that prints `THM{REDACTED}`. This is a deliberate red herring. It is **not** the room flag. The real flag is recovered in Phase 8.
 
 #### Step 4.3 Decoding the PowerShell (Base64 → UTF‑16LE)
 
@@ -735,7 +735,7 @@ The `Access_Token` value is hex. I decoded it with CyberChef's `From Hex` (delim
 **Answer to Q7 (flag):**
 
 ```text
-THM{H3y_S0_1s_iT_S4f3_T0_SaY_Th3_InterVi3w_W3nT_W3ll?!}
+THM{REDACTED}
 ```
 
 (The flag text, "Hey, so is it safe to say the interview went well?!", is the room's wry nod to the scenario.)

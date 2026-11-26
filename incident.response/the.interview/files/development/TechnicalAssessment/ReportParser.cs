@@ -51,7 +51,7 @@ namespace TechnicalAssessment
             {
                 Console.WriteLine("\n[+] Authentication successful!");
                 Console.WriteLine("[+] Welcome to the employee portal.");
-                Console.WriteLine("[+] FLAG: THM{YOU_THOUGHT_IT_WILL_BE_TH1S_EASY??}");
+                Console.WriteLine("[+] FLAG: THM{REDACTED}");
             }
             else
             {
