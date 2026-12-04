@@ -1,0 +1,122 @@
+Script started on 2026-12-04 07:20:36+03:00 [COMMAND="rlwrap nc -nlvp 6047" TERM="xterm-256color" TTY="/dev/pts/3" COLUMNS="119" LINES="29"]
+[?2004hlistening on [any] 6047 ...
+[Kconnect to [172.17.174.54] from (UNKNOWN) [172.17.160.1] 49375
+0[K0[K0b9cd9f2f1ec:/srv/app$ [K0b9cd9f2f1ec:/srv/app$ [K[?2004h0b9cd9f2f1ec:/srv/app$ ls[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls
+[Kl[Kl[Kls
+[0;0mflag1.txt[m         [1;34mregistry[m          [1;34mtemplates[m
+[0;0mmain.py[m           [0;0mrequirements.txt[m
+0b9cd9f2f1ec:/srv/app$ [K0b9cd9f2f1ec:/srv/app$ [K[?2004h0b9cd9f2f1ec:/srv/app$ cat flag1.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag1.txt
+[Kcat flag1.txt
+[KTHM{p1ckl3_r3duc3_byp4ss}
+0b9cd9f2f1ec:/srv/app$ [K0b9cd9f2f1ec:/srv/app$ [K[?2004h0b9cd9f2f1ec:/srv/app$ cd[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd
+[Kcd
+0[K0[K0b9cd9f2f1ec:~$ [K0b9cd9f2f1ec:~$ [K[?2004h0b9cd9f2f1ec:~$ ls[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls
+[Kls
+[K0b9cd9f2f1ec:~$ [K0b9cd9f2f1ec:~$ [K[?2004h0b9cd9f2f1ec:~$ id[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hid
+[Kid
+[Kuid=1500(app) gid=1500(app) groups=1500(app)
+0b9cd9f2f1ec:~$ [K0b9cd9f2f1ec:~$ [K[?2004h0b9cd9f2f1ec:~$ cd /[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd /
+[Kcd /
+[K0b9cd9f2f1ec:/$ [K0b9cd9f2f1ec:/$ [K[?2004h0b9cd9f2f1ec:/$ ls /[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls /
+[Kl[Kl[Kls /
+[1;34mbin[m    [1;34metc[m    [1;34mlib[m    [1;34mmnt[m    [1;34mproc[m   [1;34mrun[m    [1;34msrv[m    [1;34mtmp[m    [1;34mvar[m
+[1;34mdev[m    [1;34mhome[m   [1;34mmedia[m  [1;34mopt[m    [1;34mroot[m   [1;34msbin[m   [1;34msys[m    [1;34musr[m
+0b9cd9f2f1ec:/$ [K0b9cd9f2f1ec:/$ [K[?2004h0b9cd9f2f1ec:/$ ls -al /[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls -al /
+[Kls -al /
+total 64
+drwxr-xr-x    1 root     root          4096 Dec  4 04:07 [1;34m.[m
+drwxr-xr-x    1 root     root          4096 Dec  4 04:07 [1;34m..[m
+-rwxr-xr-x    1 root     root             0 Dec  4 04:07 [1;32m.dockerenv[m
+drwxr-xr-x    1 root     root          4096 Aug 19 23:41 [1;34mbin[m
+drwxr-xr-x    5 root     root           340 Dec  4 04:07 [1;34mdev[m
+drwxr-xr-x    1 root     root          4096 Dec  4 04:07 [1;34metc[m
+drwxr-xr-x    1 root     root          4096 Aug 19 23:41 [1;34mhome[m
+drwxr-xr-x    1 root     root          4096 Jun 13 16:38 [1;34mlib[m
+drwxr-xr-x    5 root     root          4096 Jun 13 16:38 [1;34mmedia[m
+drwxr-xr-x    2 root     root          4096 Jun 13 16:38 [1;34mmnt[m
+drwxr-xr-x    2 root     root          4096 Jun 13 16:38 [1;34mopt[m
+dr-xr-xr-x  141 root     root             0 Dec  4 04:07 [1;34mproc[m
+drwx------    2 root     root          4096 Jun 13 16:38 [1;34mroot[m
+drwxr-xr-x    3 root     root          4096 Jun 13 16:38 [1;34mrun[m
+drwxr-xr-x    2 root     root          4096 Jun 13 16:38 [1;34msbin[m
+drwxr-xr-x    1 root     root          4096 Aug 19 23:41 [1;34msrv[m
+dr-xr-xr-x   13 root     root             0 Dec  4 04:07 [1;34msys[m
+[Kdrwxrwxrwt    1 root     root          4096 Dec  4 04:48 [1;34mtmp[m
+drwxr-xr-x    1 root     root          4096 Aug 13 19:39 [1;34musr[m
+drwxr-xr-x    1 root     root          4096 Jun 13 16:38 [1;34mvar[m
+0b9cd9f2f1ec:/$ [K0b9cd9f2f1ec:/$ [K[?2004h0b9cd9f2f1ec:/$ cd /srv[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd /srv
+[Kcd /srv
+0[K0[K[?2004h0c[K[?2004l[K0b9cd9f2f1ec:/srv$ [K[?2004h0b9cd9f2f1ec:/srv$ cd app[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd app
+[K[K[?2004hl[K[?2004lcd app
+0[K[?2004h0ls[K[?2004l[K0b9cd9f2f1ec:/srv/app$ [K[?2004h0b9cd9f2f1ec:/srv/app$ ls[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls
+[Kls
+[K[0;0mflag1.txt[m         [1;34mregistry[m          [1;34mtemplates[m
+[0;0mmain.py[m           [0;0mrequirements.txt[m
+0b9cd9f2f1ec:/srv/app$ [K0b9cd9f2f1ec:/srv/app$ [K[?2004h0b9cd9f2f1ec:/srv/app$ cd ..[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd ..
+[Kcd ..
+0[K0[K0b9cd9f2f1ec:/srv$ [K0b9cd9f2f1ec:/srv$ [K[?2004h0b9cd9f2f1ec:/srv$ which zip[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hwhich zip
+[Kwhich zip
+[K0b9cd9f2f1ec:/srv$ [K0b9cd9f2f1ec:/srv$ [K[?2004h0b9cd9f2f1ec:/srv$ zip --help[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hzip --help
+[Kzip --help
+[Kbash: zip: command not found
+0b9cd9f2f1ec:/srv$ [K0b9cd9f2f1ec:/srv$ [K[?2004h0b9cd9f2f1ec:/srv$ tar --help[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004htar --help
+[Ktar --help
+[KBusyBox v1.37.0 (2026-01-10 15:38:28 UTC) multi-call binary.
+
+Usage: tar c|x|t [-ZzJjahmvokO] [-f TARFILE] [-C DIR] [-T FILE] [-X FILE] [LONGOPT]... [FILE]...
+
+Create, extract, or list files from a tar file
+
+	c	Create
+	x	Extract
+	t	List
+	-f FILE	Name of TARFILE ('-' for stdin/out)
+	-C DIR	Change to DIR before operation
+	-v	Verbose
+	-O	Extract to stdout
+	-m	Don't restore mtime
+	-o	Don't restore user:group
+	-k	Don't replace existing files
+	-Z	(De)compress using compress
+	-z	(De)compress using gzip
+	-J	(De)compress using xz
+	-j	(De)compress using bzip2
+	--lzma	(De)compress using lzma
+	-a	(De)compress based on extension
+	-h	Follow symlinks
+	-T FILE	File with names to include
+	-X FILE	File with glob patterns to exclude
+	--exclude PATTERN	Glob pattern to exclude
+	--overwrite		Replace existing files
+	--strip-components NUM	NUM of leading components to strip
+	--no-recursion		Don't descend in directories
+	--numeric-owner		Use numeric user:group
+	--no-same-permissions	Don't restore access permissions
+0b9cd9f2f1ec:/srv$ [K0b9cd9f2f1ec:/srv$ [K[?2004h0b9cd9f2f1ec:/srv$ [7mtar -czvf app.tar.gz app/[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004htar -czvf app.tar.gz app/
+[Ktar -czvf app.tar.gz app/
+[Ktar: can't open 'app.tar.gz': Permission denied
+0b9cd9f2f1ec:/srv$ [K0b9cd9f2f1ec:/srv$ [K[?2004h0b9cd9f2f1ec:/srv$ tar -czvf app.tar.gz app/[1@/[1@t[1@m[1@p[1@/[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004htar -czvf /tmp/app.tar.gz app/
+[Kt[Kt[Ktar -czvf /tmp/app.tar.gz app/
+app/
+app/flag1.txt
+app/registry/
+app/registry/hooks/
+app/registry/notes.txt
+app/templates/
+app/templates/index.html
+app/requirements.txt
+app/main.py
+0b9cd9f2f1ec:/srv$ [K0b9cd9f2f1ec:/srv$ [K[?2004h0b9cd9f2f1ec:/srv$ which python[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hwhich python
+[Kwhich python
+[K/usr/local/bin/python
+0b9cd9f2f1ec:/srv$ [K0b9cd9f2f1ec:/srv$ [K[?2004h0b9cd9f2f1ec:/srv$ cd /tmp[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd /tmp
+[Kcd /tmp
+0[K0[K0b9cd9f2f1ec:/tmp$ [K0b9cd9f2f1ec:/tmp$ [K[?2004h0b9cd9f2f1ec:/tmp$ ls[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls
+[Kls
+[K[0;0mapp.tar.gz[m          [1;34mmf-upload-x182ey9k[m
+0b9cd9f2f1ec:/tmp$ [K0b9cd9f2f1ec:/tmp$ [K[?2004h0b9cd9f2f1ec:/tmp$ python -m http.server 8080[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hpython -m http.server 8080
+[Kp[Kp[Kpython -m http.server 8080
+Serving HTTP on 0.0.0.0 port 8080 (http://0.0.0.0:8080/) ...
+[K
+[?2004l
+Script done on 2026-12-04 07:53:58+03:00 [COMMAND_EXIT_CODE="1"]

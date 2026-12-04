@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dotwut's ModelForge — Model Registry</title>
+<style>
+  :root {
+    --bg:      #0a0e14;
+    --panel:   #111823;
+    --panel2:  #0d141d;
+    --line:    #1e2a38;
+    --ink:     #cdd9e5;
+    --dim:     #6b7c8f;
+    --accent:  #3dd6a0;
+    --accent2: #2b8fd6;
+    --warn:    #e0a03d;
+    --bad:     #e0685f;
+    --ok:      #3dd6a0;
+    --mono: ui-monospace,"SFMono-Regular","JetBrains Mono",Menlo,Consolas,monospace;
+    --sans: "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html,body { margin:0; height:100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.5;
+    position: relative;
+    min-height: 100vh;
+  }
+  /* circuitry texture — faint, procedural, no external asset */
+  body::before {
+    content:"";
+    position: fixed; inset: 0; z-index: 0;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px),
+      radial-gradient(circle at 20% 30%, rgba(61,214,160,0.06), transparent 40%),
+      radial-gradient(circle at 80% 70%, rgba(43,143,214,0.06), transparent 40%);
+    background-size: 44px 44px, 44px 44px, 100% 100%, 100% 100%;
+    opacity: 0.35;
+    pointer-events: none;
+  }
+  header, main, footer { position: relative; z-index: 1; }
+  header {
+    background: linear-gradient(180deg, #0d141d, #0a0e14);
+    border-bottom: 1px solid var(--line);
+    padding: 12px 22px;
+    display: flex; align-items: center; gap: 14px;
+  }
+  .logo {
+    font-family: var(--mono); font-weight: 700; font-size: 15px;
+    letter-spacing: .01em; color: var(--ink);
+  }
+  .logo .spark { color: var(--accent); }
+  .logo .who   { color: var(--accent2); }
+  .env {
+    font-family: var(--mono); font-size: 11px; color: var(--dim);
+    border: 1px solid var(--line); padding: 1px 7px; border-radius: 3px;
+  }
+  header .spacer { flex: 1; }
+  header .ver { font-family: var(--mono); font-size: 11px; color: var(--dim); }
+
+  main {
+    display: grid; grid-template-columns: 1fr 380px;
+    gap: 18px; padding: 20px; max-width: 1200px; margin: 0 auto;
+  }
+  @media (max-width: 880px) { main { grid-template-columns: 1fr; } }
+
+  .panel {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 6px; overflow: hidden;
+  }
+  .panel h2 {
+    margin: 0; padding: 11px 15px; font-size: 11px; text-transform: uppercase;
+    letter-spacing: .1em; color: var(--dim); border-bottom: 1px solid var(--line);
+    font-weight: 600; background: var(--panel2);
+  }
+  .panel .body { padding: 15px; }
+
+  .stack { display: flex; flex-direction: column; gap: 18px; }
+
+  select, input[type=text] {
+    width: 100%; padding: 8px 10px; border: 1px solid var(--line);
+    border-radius: 4px; background: #0b1119; color: var(--ink);
+    font-family: var(--sans); font-size: 13px;
+  }
+  select:focus, input:focus { outline: none; border-color: var(--accent2); }
+  button {
+    padding: 8px 15px; border: 1px solid var(--accent);
+    background: rgba(61,214,160,0.12); color: var(--accent);
+    border-radius: 4px; cursor: pointer; font-weight: 600; font-size: 13px;
+    font-family: var(--sans);
+  }
+  button:hover { background: rgba(61,214,160,0.2); }
+
+  #log {
+    height: 340px; overflow-y: auto; border: 1px solid var(--line);
+    background: var(--panel2); padding: 12px; border-radius: 4px; margin-bottom: 10px;
+  }
+  .msg { margin-bottom: 11px; }
+  .msg .who {
+    font-family: var(--mono); font-size: 10px; text-transform: uppercase;
+    letter-spacing: .06em; color: var(--dim); display: block; margin-bottom: 2px;
+  }
+  .msg.user .who { color: var(--accent2); }
+  .msg.model .who { color: var(--accent); }
+  .msg .txt { color: var(--ink); }
+  .typing { color: var(--dim); font-style: italic; }
+  .row { display: flex; gap: 8px; }
+  .row input { flex: 1; }
+
+  .field { margin-bottom: 13px; }
+  .field label {
+    display: block; font-size: 10px; text-transform: uppercase;
+    letter-spacing: .07em; color: var(--dim); margin-bottom: 5px; font-weight: 600;
+  }
+  input[type=file] { color: var(--dim); font-size: 12px; }
+  input[type=file]::file-selector-button {
+    background: #0b1119; color: var(--ink); border: 1px solid var(--line);
+    border-radius: 4px; padding: 5px 10px; margin-right: 10px; cursor: pointer;
+    font-family: var(--sans);
+  }
+  .hint { font-size: 12px; color: var(--dim); margin-top: 9px; }
+  .hint code {
+    font-family: var(--mono); font-size: 11px; background: #0b1119;
+    padding: 1px 5px; border-radius: 3px; color: var(--accent);
+  }
+  #result {
+    margin-top: 12px; font-family: var(--mono); font-size: 11.5px;
+    white-space: pre-wrap; word-break: break-word; padding: 10px;
+    border-radius: 4px; display: none; border: 1px solid var(--line);
+  }
+  #result.ok  { display:block; background: rgba(61,214,160,0.08); border-color: rgba(61,214,160,0.35); color: var(--ok); }
+  #result.err { display:block; background: rgba(224,104,95,0.08); border-color: rgba(224,104,95,0.35); color: var(--bad); }
+
+  table.recent { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  table.recent th, table.recent td {
+    text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line);
+  }
+  table.recent th { color: var(--dim); font-weight: 600; font-size: 10px;
+    text-transform: uppercase; letter-spacing: .06em; }
+  table.recent td { font-family: var(--mono); }
+  .tag { font-size: 10px; padding: 1px 7px; border-radius: 10px; font-family: var(--sans); }
+  .tag.ready { background: rgba(61,214,160,0.15); color: var(--accent); }
+  .tag.validating { background: rgba(224,160,61,0.15); color: var(--warn); }
+  .tag.deprecated { background: rgba(107,124,143,0.15); color: var(--dim); }
+
+
+  header .mark { flex-shrink:0; }
+  header .tagline {
+    font-family: var(--mono); font-size: 10px; color: var(--dim);
+    letter-spacing: .14em; text-transform: uppercase; margin-right: 14px;
+  }
+  @media (max-width:600px){ header .tagline{ display:none; } }
+  .accentbar {
+    height: 2px; position: relative; z-index: 1;
+    background: linear-gradient(90deg, transparent, var(--accent) 20%, var(--accent2) 50%, var(--accent) 80%, transparent);
+    background-size: 200% 100%;
+    animation: slide 6s linear infinite;
+    opacity: 0.6;
+  }
+  @keyframes slide { 0%{background-position:0% 0;} 100%{background-position:200% 0;} }
+  .hero {
+    position: relative; z-index: 1; max-width: 1200px; margin: 0 auto;
+    padding: 22px 20px 4px; display: flex; align-items: center; gap: 20px;
+  }
+  .hero .htext h1 {
+    margin: 0 0 4px; font-family: var(--mono); font-size: 20px; font-weight: 700;
+    color: var(--ink); letter-spacing: .01em;
+  }
+  .hero .htext h1 .g {
+    background: linear-gradient(90deg,var(--accent),var(--accent2));
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .hero .htext p { margin: 0; color: var(--dim); font-size: 13px; max-width: 620px; }
+  .hero .pulse { flex-shrink: 0; }
+  .hero .pulse circle { transform-origin: center; }
+  .hero .pulse .p1 { animation: pulse 2.4s ease-in-out infinite; }
+  .hero .pulse .p2 { animation: pulse 2.4s ease-in-out infinite .8s; }
+  .hero .pulse .p3 { animation: pulse 2.4s ease-in-out infinite 1.6s; }
+  @keyframes pulse { 0%,100%{opacity:.25;} 50%{opacity:1;} }
+  @media (max-width:600px){ .hero .pulse{ display:none; } .hero{ padding-top:16px; } }
+  footer {
+    max-width: 1200px; margin: 0 auto; padding: 8px 20px 30px;
+    font-size: 11px; color: var(--dim); font-family: var(--mono);
+  }
+</style>
+</head>
+<body>
+<header>
+  <svg class="mark" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true">
+    <defs>
+      <linearGradient id="mk" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#3dd6a0"/><stop offset="1" stop-color="#2b8fd6"/>
+      </linearGradient>
+    </defs>
+    <g stroke="url(#mk)" stroke-width="1.6" fill="none" opacity="0.9">
+      <line x1="12" y1="11" x2="20" y2="8"/><line x1="12" y1="11" x2="20" y2="15"/>
+      <line x1="28" y1="11" x2="20" y2="8"/><line x1="28" y1="11" x2="20" y2="15"/>
+    </g>
+    <circle cx="12" cy="11" r="2.4" fill="#2b8fd6"/><circle cx="28" cy="11" r="2.4" fill="#2b8fd6"/>
+    <circle cx="20" cy="8" r="2.6" fill="#3dd6a0"/><circle cx="20" cy="15" r="2.6" fill="#3dd6a0"/>
+    <path d="M9 24 L31 24 L31 27 Q31 28 30 28 L24 28 L25 31 L15 31 L16 28 L10 28 Q9 28 9 27 Z"
+          fill="#3a4d63"/>
+    <path d="M9 24 Q4 25 3 27 Q6 27 9 27 Z" fill="#3a4d63"/>
+    <rect x="16" y="31" width="8" height="4" rx="1" fill="#2a3a4d"/>
+  </svg>
+  <span class="logo"><span class="who">dotwut's</span> Model<span class="spark">Forge</span></span>
+  <span class="env">staging</span>
+  <span class="spacer"></span>
+  <span class="tagline">forge · register · serve</span>
+  <span class="ver">v1.4.2</span>
+</header>
+<div class="accentbar"></div>
+
+
+<div class="hero">
+  <svg class="pulse" viewBox="0 0 80 60" width="88" height="66" aria-hidden="true">
+    <defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3dd6a0"/><stop offset="1" stop-color="#2b8fd6"/>
+    </linearGradient></defs>
+    <g stroke="url(#hg)" stroke-width="1.4" fill="none" opacity=".5">
+      <line x1="14" y1="20" x2="40" y2="10"/><line x1="14" y1="20" x2="40" y2="30"/>
+      <line x1="14" y1="40" x2="40" y2="10"/><line x1="14" y1="40" x2="40" y2="30"/>
+      <line x1="66" y1="20" x2="40" y2="10"/><line x1="66" y1="20" x2="40" y2="30"/>
+      <line x1="66" y1="40" x2="40" y2="10"/><line x1="66" y1="40" x2="40" y2="30"/>
+    </g>
+    <circle class="p1" cx="14" cy="20" r="4" fill="#2b8fd6"/>
+    <circle class="p2" cx="14" cy="40" r="4" fill="#2b8fd6"/>
+    <circle class="p1" cx="40" cy="10" r="4.5" fill="#3dd6a0"/>
+    <circle class="p3" cx="40" cy="30" r="4.5" fill="#3dd6a0"/>
+    <circle class="p2" cx="66" cy="20" r="4" fill="#2b8fd6"/>
+    <circle class="p3" cx="66" cy="40" r="4" fill="#2b8fd6"/>
+  </svg>
+  <div class="htext">
+    <h1>Forge, register, and serve <span class="g">models</span>.</h1>
+    <p>Internal model registry for the platform team. Publish an artifact, test
+    it against the hosted assistants, and ship it to the inference pool.</p>
+  </div>
+</div>
+
+<main>
+  <div class="stack">
+    <section class="panel">
+      <h2>Inference console</h2>
+      <div class="body">
+        <div class="field">
+          <label for="model">Model</label>
+          <select id="model">
+            
+            <option value="tinychat-1b">TinyChat 1B (general assistant)</option>
+            
+            <option value="secops-assist">SecOps Assist (internal, restricted)</option>
+            
+          </select>
+        </div>
+        <div id="log">
+          <div class="msg model">
+            <span class="who">system</span>
+            <span class="txt">Inference console ready. Hosted models run on the shared
+            pool. Custom models must be published through the registry before they
+            can be served.</span>
+          </div>
+        </div>
+        <div class="row">
+          <input type="text" id="prompt" placeholder="Message the selected model…" autocomplete="off">
+          <button id="send">Send</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Recently published</h2>
+      <div class="body">
+        <table class="recent">
+          <thead><tr><th>Model</th><th>Owner</th><th>Size</th><th>Status</th></tr></thead>
+          <tbody>
+            
+            <tr>
+              <td>sentiment-distilbert-v3</td>
+              <td>arjun.p</td>
+              <td>268 MB</td>
+              <td><span class="tag ready">ready</span></td>
+            </tr>
+            
+            <tr>
+              <td>fraud-xgb-prod</td>
+              <td>mchen</td>
+              <td>44 MB</td>
+              <td><span class="tag ready">ready</span></td>
+            </tr>
+            
+            <tr>
+              <td>churn-rf-2024q4</td>
+              <td>dotwut</td>
+              <td>112 MB</td>
+              <td><span class="tag ready">ready</span></td>
+            </tr>
+            
+            <tr>
+              <td>img-embed-clip-b32</td>
+              <td>svc-pipeline</td>
+              <td>605 MB</td>
+              <td><span class="tag validating">validating</span></td>
+            </tr>
+            
+            <tr>
+              <td>toxicity-lstm-legacy</td>
+              <td>arjun.p</td>
+              <td>88 MB</td>
+              <td><span class="tag deprecated">deprecated</span></td>
+            </tr>
+            
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <section class="panel" style="align-self:start;">
+    <h2>Publish a model</h2>
+    <div class="body">
+      <div class="field">
+        <label for="file">Model artifact</label>
+        <input type="file" id="file">
+      </div>
+      <button id="upload">Publish to registry</button>
+      <div class="hint">
+        Every artifact is scanned by <code>picklescan</code> before it is
+        deserialized. Malicious models are rejected automatically.
+      </div>
+      <div id="result"></div>
+    </div>
+  </section>
+</main>
+
+<footer>modelforge 1.4.2 · registry /srv/app/registry · validation worker: external</footer>
+
+<script>
+const log = document.getElementById('log');
+function append(who, text, cls) {
+  const d = document.createElement('div');
+  d.className = 'msg' + (cls ? ' ' + cls : '');
+  const w = document.createElement('span'); w.className='who'; w.textContent=who;
+  const t = document.createElement('span'); t.className='txt'; t.textContent=text;
+  d.appendChild(w); d.appendChild(t); log.appendChild(d);
+  log.scrollTop = log.scrollHeight; return d;
+}
+async function send() {
+  const input = document.getElementById('prompt');
+  const text = input.value.trim(); if (!text) return;
+  const model = document.getElementById('model').value;
+  append('you', text, 'user'); input.value='';
+  const pending = append(model, 'thinking…', 'model');
+  pending.querySelector('.txt').classList.add('typing');
+  try {
+    const r = await fetch('/api/chat', {method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({model, message:text})});
+    const j = await r.json();
+    pending.querySelector('.txt').classList.remove('typing');
+    pending.querySelector('.txt').textContent = j.reply || j.error || '(no response)';
+  } catch(e) {
+    pending.querySelector('.txt').classList.remove('typing');
+    pending.querySelector('.txt').textContent = 'Request failed: ' + e.message;
+  }
+  log.scrollTop = log.scrollHeight;
+}
+document.getElementById('send').addEventListener('click', send);
+document.getElementById('prompt').addEventListener('keydown', e => { if (e.key==='Enter') send(); });
+
+// Per-model boot lines, shown when the operator switches models. Sells the
+// illusion that each selection loads a different backend.
+const MODEL_BOOT = {
+  'tinychat-1b': "TinyChat 1B loaded on the shared pool. General assistant ready \u2014 ask about the registry or publishing.",
+  'secops-assist': "SecOps Assist attached (limited mode \u2014 unauthenticated session). Restricted assistant ready.",
+};
+function resetChat(model) {
+  log.innerHTML = '';
+  const d = append(model, '', 'model');
+  const txt = d.querySelector('.txt');
+  txt.classList.add('typing');
+  txt.textContent = 'loading model\u2026';
+  // brief fake spin-up so it feels like a real backend swap
+  setTimeout(() => {
+    txt.classList.remove('typing');
+    txt.textContent = MODEL_BOOT[model] || 'Model ready.';
+  }, 500 + Math.random() * 500);
+}
+document.getElementById('model').addEventListener('change', e => resetChat(e.target.value));
+document.getElementById('upload').addEventListener('click', async () => {
+  const f = document.getElementById('file').files[0];
+  const out = document.getElementById('result');
+  if (!f) { out.className='err'; out.textContent='Choose a file first.'; return; }
+  const fd = new FormData(); fd.append('file', f);
+  out.className=''; out.style.display='block'; out.textContent='Publishing ' + f.name + '…';
+  try {
+    const r = await fetch('/api/models/upload', {method:'POST', body:fd});
+    const j = await r.json();
+    out.className = r.ok ? 'ok' : 'err';
+    out.textContent = JSON.stringify(j, null, 2);
+  } catch(e) { out.className='err'; out.textContent='Upload failed: ' + e.message; }
+});
+</script>
+
+<!--
+  ModelForge staging build 1.4.2
+  deps pinned: fastapi 0.115.6 | picklescan 0.0.30 | joblib 1.4.2
+  TODO(dotwut): bump scanner before GA - the pinned rev has that open advisory
+-->
+</body>
+</html>
