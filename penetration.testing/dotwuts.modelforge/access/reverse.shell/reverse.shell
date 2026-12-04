@@ -7,7 +7,7 @@ Script started on 2026-12-04 07:20:36+03:00 [COMMAND="rlwrap nc -nlvp 6047" TERM
 [0;0mmain.py[m           [0;0mrequirements.txt[m
 0b9cd9f2f1ec:/srv/app$ [K0b9cd9f2f1ec:/srv/app$ [K[?2004h0b9cd9f2f1ec:/srv/app$ cat flag1.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag1.txt
 [Kcat flag1.txt
-[KTHM{p1ckl3_r3duc3_byp4ss}
+[KTHM{REDACTED}
 0b9cd9f2f1ec:/srv/app$ [K0b9cd9f2f1ec:/srv/app$ [K[?2004h0b9cd9f2f1ec:/srv/app$ cd[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcd
 [Kcd
 0[K0[K0b9cd9f2f1ec:~$ [K0b9cd9f2f1ec:~$ [K[?2004h0b9cd9f2f1ec:~$ ls[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls
