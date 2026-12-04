@@ -36,7 +36,7 @@ modelsvc@modelforge:~$ [Kmodelsvc@modelforge:~$ [K[?2004hmodelsvc@model
 flag2.txt
 modelsvc@modelforge:~$ [Kmodelsvc@modelforge:~$ [K[?2004hmodelsvc@modelforge:~$ cat flag2.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag2.txt
 [Kcat flag2.txt[Kcat flag2.txt[Kcat flag2.txt
-THM{h0st_h00k_3sc4p3}
+THM{REDACTED}
 modelsvc@modelforge:~$ [Kmodelsvc@modelforge:~$ [K[?2004hmodelsvc@modelforge:~$ sudo -l[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hsudo -l
 [Ksudo -l[Ksudo -l[Ksudo -l
 Matching Defaults entries for modelsvc on modelforge:
@@ -97,7 +97,7 @@ root@modelforge:~# [Kroot@modelforge:~# [K[?2004hroot@modelforge:~# ls
 flag3.txt
 root@modelforge:~# [Kroot@modelforge:~# [K[?2004hroot@modelforge:~# cat flag3.txt[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hcat flag3.txt
 [Kcat flag3.txt
-[KTHM{rsync_3tc_0wnz_r00t}
+[KTHM{REDACTED}
 root@modelforge:~# [Kroot@modelforge:~# [K[?2004hroot@modelforge:~# ls -L[Kal[?2004l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[?2004hls -al
 [Kls -al
 total 24
