@@ -56,9 +56,9 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .phone {
+  .writeup-btn,
+  .writeup-btn::before {
     animation: none;
-    transform: rotate(-90deg);
   }
 }
 
@@ -74,8 +74,6 @@ body {
 /* Writeups button (top-right corner of the badge) */
 .writeup-btn {
   --wb-color: #79818f;
-  --wb-tooltip-bg: #1c2538; /* adjust to match the badge's exact background */
-  --wb-tooltip-border: rgba(121, 129, 143, 0.25);
 
   position: absolute;
   top: 14px;
@@ -86,13 +84,23 @@ body {
   justify-content: center;
   width: 32px;
   height: 32px;
+  border-radius: 50%;
   color: var(--wb-color);
   cursor: pointer;
+  transition: color 0.15s ease;
+  /* 5s initial delay (first run only), then an 8s cycle: 3 pulses of 1s + 5s pause */
+  animation: writeup-pulse 8s ease-in-out 5s infinite;
+}
+
+.writeup-btn:hover {
+  color: #f9f9fb; /* icon color only, no background */
+  animation: none; /* stop pulsing while hovered */
 }
 
 .writeup-btn svg {
   width: 18px;
   height: 18px;
+  overflow: visible; /* let the stroke extend outside the viewBox */
 }
 
 /* Tooltip: lives outside the scaled badge so it keeps the browser's text size */
@@ -106,7 +114,7 @@ body {
   border: 1px solid rgba(121, 129, 143, 0.3);
   border-radius: 8px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
-  color: #79818f;
+  color: #f9f9fb;
   font: 1rem/1.2 system-ui, sans-serif;
   white-space: nowrap;
   pointer-events: none;
@@ -122,5 +130,49 @@ body {
 @media (hover: none), (pointer: coarse) {
   #tooltip {
     display: none;
+  }
+}
+
+/* Icon color pulse (1s each): #79818f -> #f9f9fb -> #ffffff -> #79818f.
+   3 pulses = 0-37.5% of the 8s cycle, the remaining 5s is the pause. */
+@keyframes writeup-pulse {
+  0%, 12.5%, 25% {
+    color: #79818f;
+  }
+  5%, 17.5%, 30% {
+    color: #f9f9fb;
+  }
+  8.75%, 21.25%, 33.75% {
+    color: #ffffff;
+  }
+  12.49%, 24.99%, 37.49%, 100% {
+    color: #79818f;
+  }
+}
+
+/* Silhouette-shaped border ripple: a stroked copy of the pen path behind the icon.
+   Same 8s cycle / 5s delay as the icon color pulse, 3 pulses then the pause. */
+.writeup-btn .ripple {
+  stroke: #79818f;
+  stroke-width: 0;
+  stroke-linejoin: round;
+  opacity: 0;
+  animation: writeup-ripple 8s ease-out 5s infinite;
+}
+
+.writeup-btn:hover .ripple {
+  animation: none;
+}
+
+/* stroke-width is in viewBox units (512 units = 18px): 180 units is about 6.3px of stroke,
+   so roughly 3px of visible border outside the icon */
+@keyframes writeup-ripple {
+  0%, 12.5%, 25% {
+    stroke-width: 0;
+    opacity: 0.7;
+  }
+  12.49%, 24.99%, 37.49%, 100% {
+    stroke-width: 180;
+    opacity: 0;
   }
 }
