@@ -176,3 +176,59 @@ body {
     opacity: 0;
   }
 }
+
+/* Touch devices: two always-visible tooltips, positioned by placeTips() in script.js */
+.tip-fixed {
+  display: none;
+  visibility: hidden; /* until JS has positioned it */
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 5; /* below #rotate-hint (z-index: 10) */
+  padding: 6px 10px;
+  background: #1c2538; /* match the badge background */
+  border: 1px solid rgba(121, 129, 143, 0.3);
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  color: #f9f9fb;
+  font: 0.875rem/1.2 system-ui, sans-serif;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.tip-fixed.placed {
+  visibility: visible;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .tip-fixed {
+    display: block;
+    animation: tip-pulse 2s ease-in-out infinite;
+  }
+}
+
+@keyframes tip-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tip-fixed {
+    animation: none;
+  }
+}
+
+/* Right-pointing arrow, vertically centered, blended with the tooltip box */
+.tip-fixed::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -6px; /* centers the square on the tooltip's outer right edge (5px half-width + 1px border) */
+  width: 10px;
+  height: 10px;
+  box-sizing: border-box;
+  background: #1c2538; /* same as the tooltip background */
+  border-top: 2px solid rgba(121, 129, 143, 0.3);
+  border-right: 2px solid rgba(121, 129, 143, 0.3);
+  transform: translateY(-50%) scale(1.1, 0.4) rotate(45deg);
+}

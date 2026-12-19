@@ -14,6 +14,7 @@ function fit() {
     scale = Math.min(scale, (window.innerHeight * 0.9) / h);
   }
   badge.style.transform = 'scale(' + scale + ')';
+  placeTips();
 }
 
 // The badge loads asynchronously, so re-fit whenever its size changes
@@ -56,3 +57,39 @@ document.querySelectorAll('[data-tip]').forEach((el) => {
   el.addEventListener('mousemove', moveTooltip);
   el.addEventListener('mouseleave', () => tooltip.classList.remove('visible'));
 });
+
+// Touch devices: always-visible tooltips, positioned relative to the scaled badge
+const touchUI = window.matchMedia('(hover: none), (pointer: coarse)');
+const tipProfile = document.getElementById('tip-profile');
+const tipWriteup = document.getElementById('tip-writeup');
+const writeupIcon = document.querySelector('.writeup-btn svg');
+
+tipProfile.textContent = document.querySelector('.card-link').dataset.tip;
+tipWriteup.textContent = document.querySelector('.writeup-btn').dataset.tip;
+
+// Profile picture geometry as fractions of the badge box (measured from the desktop render)
+const PIC_LEFT = 0.42;   // left edge of the picture
+const PIC_MID_Y = 0.337; // vertical center of the picture
+const TIP_GAP = 15;      // px between a tooltip and what it points at
+
+function placeTips() {
+  if (!touchUI.matches) return;
+  const b = badge.getBoundingClientRect();
+
+  // Card tooltip: left of the profile picture, vertically centered on it
+  const p = tipProfile.getBoundingClientRect();
+  const px = b.left + b.width * PIC_LEFT - p.width - TIP_GAP;
+  const py = b.top + b.height * PIC_MID_Y - p.height / 2;
+  tipProfile.style.transform = 'translate(' + px + 'px, ' + py + 'px)';
+  tipProfile.classList.add('placed');
+
+  // Writeup tooltip: left of the pen icon, vertically centered on it
+  const i = writeupIcon.getBoundingClientRect();
+  const w = tipWriteup.getBoundingClientRect();
+  const wx = Math.max(4, i.left - w.width - TIP_GAP);
+  const wy = i.top + i.height / 2 - w.height / 2;
+  tipWriteup.style.transform = 'translate(' + wx + 'px, ' + wy + 'px)';
+  tipWriteup.classList.add('placed');
+}
+
+touchUI.addEventListener('change', placeTips);
