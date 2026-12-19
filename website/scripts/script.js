@@ -32,3 +32,27 @@ hint.addEventListener('click', async () => {
     /* not supported (e.g. iOS), ignore */
   }
 });
+
+// Cursor-following tooltip (text comes from data-tip on the hovered element)
+const tooltip = document.getElementById('tooltip');
+const TIP_OFFSET = 14;
+
+function moveTooltip(e) {
+  const r = tooltip.getBoundingClientRect();
+  let x = e.clientX + TIP_OFFSET;
+  let y = e.clientY + TIP_OFFSET;
+  // flip to the other side of the cursor near the viewport edges
+  if (x + r.width > window.innerWidth) x = e.clientX - r.width - TIP_OFFSET;
+  if (y + r.height > window.innerHeight) y = e.clientY - r.height - TIP_OFFSET;
+  tooltip.style.transform = 'translate(' + x + 'px, ' + y + 'px)';
+}
+
+document.querySelectorAll('[data-tip]').forEach((el) => {
+  el.addEventListener('mouseenter', (e) => {
+    tooltip.textContent = el.dataset.tip;
+    tooltip.classList.add('visible');
+    moveTooltip(e);
+  });
+  el.addEventListener('mousemove', moveTooltip);
+  el.addEventListener('mouseleave', () => tooltip.classList.remove('visible'));
+});
